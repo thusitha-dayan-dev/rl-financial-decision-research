@@ -18,14 +18,68 @@ A Python research project investigating how recurrent agents learn financial dec
 - Reproducible evidence packaging: original source snapshots, historical protocols and conclusions, and SHA-256 provenance.
 
 ```mermaid
-flowchart LR
-    A[Historical candles and funding] --> B[Causal features and completed-candle history]
-    B --> C[Recurrent PPO / Double DQN]
-    C --> D[Delayed execution and account state]
-    D --> E[Equity, fees, funding and trade ledgers]
-    E --> F[Chronological base / stress evaluation]
-    F --> G[Fixed gates and diagnostic conclusions]
+flowchart TD
+    A["1. Candles and funding"] --> B["2. Causal market features"]
+    B --> C["3. Completed-candle history"]
+    C --> D["4. Recurrent PPO or Double DQN"]
+    D --> E["5. Next-close execution"]
+    E --> F["6. Account and trade ledgers"]
+    F --> G["7. Base and stress evaluation"]
+    G --> H["8. Evidence and research decision"]
 ```
+
+The diagram reads **from top to bottom**. Each step is explained below so the workflow remains readable without opening the graphic.
+
+| Stage | What happens | Why it matters |
+|---|---|---|
+| Inputs | Historical candles and funding records supply market and settlement information. | Price movement alone does not describe net trading returns. |
+| Features | Indicators are calculated from available observations, scaled and aligned across timeframes. | Future information must not enter the decision state. |
+| History | The reference exposes hourly candles from 28 completed UTC days. | The agent can examine temporal context while respecting availability boundaries. |
+| Learning | PPO learns a recurrent policy; Double DQN learns recurrent action values through replay. | Different learning recipes can be compared under a common economic task. |
+| Execution | A requested action is processed at the following close, subject to position rules. | The agent cannot trade retrospectively at the close used to make its decision. |
+| Accounting | The simulator saves equity, executed trades, fees, funding and rewards. | Reported performance can be reconciled with economic events. |
+| Evaluation | Final policies run on later development blocks under base and stress costs. | A favorable training score or single seed is insufficient. |
+| Decision | Saved results are checked against the study's fixed criteria. | Failed gates remain failed; limitations and unresolved questions stay visible. |
+
+## Research question and scope
+
+The central question is whether an agent can identify useful **WAIT, LONG and SHORT** decisions after realistic execution costs. A successful implementation must first handle causal inputs and account cashflows correctly. A successful trading hypothesis must additionally demonstrate positive economics under the specified evaluation criteria. The project measures these separately.
+
+BTCUSDT USDT-M futures is the principal research setting. ETHUSDT and SOLUSDT were included in a matched generalization study. Synthetic markets are used as controlled learning tests: a known artificial signal can reveal whether a learner acquires the intended behavior, but it cannot establish that the same opportunity exists in actual markets.
+
+## Feature engineering and observation design
+
+The [original feature pipeline](archive/feature_engineering.py) works across 5-minute, 15-minute, hourly, four-hour and daily candle resolutions. Its indicator families include trend and momentum, volatility/range, volume/flow and cyclical calendar information. Examples include EMA distances, MACD, RSI, ATR, volume ratios and cumulative volume delta. Feature selection and environment filtering determine the final native schema; not every intermediate indicator becomes a policy input.
+
+Scaling is part of the design. The pipeline uses timeframe-specific rolling windows, a log transformation for volume ratios, bounded oscillator transformations and clipping. Some trend features use standard-deviation scaling without mean subtraction to preserve directional information. Raw prices and ATR remain available for execution calculations while the environment separates execution fields from the learned feature matrix.
+
+The matched hourly reference uses **60 market features**. Its 86-value observation combines those with **22 account fields, three pending-action indicators and one history lookup key**. A separately bound history table supplies the completed-candle tensor. This avoids describing the entire history tensor as just another scalar feature. See the [source guide](docs/SOURCE_GUIDE.md) for construction and normalization modules.
+
+## Training recipes and comparison design
+
+| Component | Hourly recurrent PPO reference | BTC recurrent Double DQN |
+|---|---|---|
+| Learning approach | Recurrent actor/critic policy learning using SB3/sb3-contrib | Recurrent action-value learning with a separate target network |
+| Recorded seeds | 42, 43, 44 | 42, 43, 44 |
+| Transitions per seed | 1,048,576 | 1,000,000 |
+| Temporal representation | History-aware feature extractor and LSTM | History-aware feature extractor and LSTM |
+| Training data handling | On-policy rollouts | 65,536-transition FIFO replay |
+| Recurrent replay | Not applicable to the PPO rollout recipe | 16 burn-in steps, 16 loss steps, 16 sequences per update |
+| Evaluation endpoint | Saved final reference policies | Final policies; no best-checkpoint selection |
+
+The DQN recipe uses gamma 0.999, Adam at 0.0001, Huber loss and a hard target copy every 100 updates. Its exploration probability falls from 1.0 to 0.10 over the first 200,000 transitions. Each seed completed 3,875 updates. Burn-in reconstructs recurrent context before loss calculation, while terminal masking prevents bootstrapping beyond an episode boundary.
+
+These are **complete recipe comparisons**, with different transition budgets and learning mechanisms. They do not isolate one optimizer or architecture change. The [original BTC protocol](archive/research/dqn_comparison/double_dqn/btc/README.md) records the budgets, support requirements, relative-improvement rules and absolute economic criteria.
+
+## Execution, reward and evaluation
+
+In the reference study, decisions are requested on a 15-minute clock and executed on the following close. Position eligibility, minimum holding time, re-entry cooldown, stops/targets and finite episode boundaries affect what a request can actually do. WAIT in the original environment is not a command to flatten an existing position.
+
+The study adapter uses fixed position sizing, three-times leverage, historical funding and explicit fee assumptions. Base and stress conditions assess the sensitivity to friction. Fees and funding affect account equity; slippage is already reflected in execution prices, so it must not be subtracted a second time when interpreting executed gross returns. Reward and final accounting must be read in the context of the specific registered study.
+
+For the BTC DQN comparison, each final policy is evaluated on **three later development blocks × two cost settings**. With three seeds, this produces **18 streams**. Each stream contains **19 separately reset mandates of 1,024 steps**. A mandate is a finite simulation episode with its own starting capital, not a continuation of one compounded trading account.
+
+These periods had already been used for development. Different seeds, cost paths and overlapping timestamps are not independent fresh-market confirmations. The reports therefore distinguish descriptive comparisons, economic gates and remaining uncertainty instead of presenting the best cell as an out-of-sample success.
 
 ## Research period and evolution
 
@@ -45,6 +99,16 @@ The project evolved from shaped rewards and continuous actions to equity-based r
 | Options-expiry source feasibility | Six bounded primary-document requests | `SOURCE_NOT_ESTABLISHED`; stopped before market-data acquisition |
 
 ![Saved BTC PPO versus Double DQN results](docs/assets/btc-comparison.png)
+
+[Open the chart at full resolution](docs/assets/btc-comparison.png). The same values are available below without relying on the image:
+
+| Seed | PPO base | DQN base | PPO stress | DQN stress |
+|---|---:|---:|---:|---:|
+| 42 | -48.96 | -95.03 | -89.12 | -162.31 |
+| 43 | -62.92 | -29.19 | -126.33 | -51.39 |
+| 44 | -51.16 | -55.80 | -100.53 | -83.30 |
+
+Values are mean net USDT per reset mandate. Some DQN comparisons reduced the loss, but none of these seed/cost aggregates became positive. Relative improvement and absolute profitability are different claims.
 
 The chart reports **mean net USDT per separately reset mandate**, not compounded portfolio performance. It aggregates three development blocks for each seed/cost setting; overlapping observations are not independent evidence. [Chart source and regeneration](docs/CONCLUSIONS.md#reading-the-comparison-chart).
 
@@ -88,6 +152,17 @@ python -m rl_research.train --steps 2048 --output outputs/demo
 ```
 
 The demo writes a saved model and JSON evaluation ledger to a new output directory. It refuses to overwrite an existing run. The step budget must be a multiple of 64, between 64 and 65,536. For a short software check, use `--steps 128 --output outputs/smoke`.
+
+### What the public demo does
+
+1. Generates a seeded OHLCV series locally and calculates six causal features after warm-up.
+2. Trains a small CPU recurrent PPO in a simplified next-close target-inventory environment.
+3. Saves the trained model, reloads that artifact and resets recurrent state for evaluation.
+4. Evaluates on a different generated series and writes an accounting ledger.
+
+The output directory contains `model.zip` and `report.json`. The report records the training/evaluation step counts, initial/final equity, per-step cashflows, dependency versions and checkpoint SHA-256. Generated outputs are Git-ignored. A positive synthetic result would still not be evidence of a profitable BTC strategy.
+
+The demo's actions target FLAT, LONG or SHORT inventory. It does not implement the original mandate's full holding/cooldown, stop/target, margin or historical-data machinery. Use it to inspect feature timing, delayed fills, model persistence and accounting; use the archive and reports to study the original research implementation.
 
 To inspect the evidence without installing ML packages:
 

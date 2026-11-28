@@ -29,7 +29,7 @@ def main():
     with (output/'btc-comparison.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=list(table[0]));w.writeheader();w.writerows(table)
     plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11})
-    fig, axes=plt.subplots(1,2,figsize=(11,4.6),sharey=True,layout='constrained')
+    fig, axes=plt.subplots(2,1,figsize=(8,9),sharey=True,layout='constrained')
     fig.set_facecolor('#f8fafc')
     for ax,cost in zip(axes,('Base','Stress')):
         ax.set_facecolor('#f8fafc')
@@ -43,8 +43,9 @@ def main():
         for side in ('top','right'):ax.spines[side].set_visible(False)
     axes[0].set_ylabel('Mean net USDT per reset mandate')
     axes[0].legend(loc='lower left',frameon=False,fontsize=9)
-    fig.suptitle('BTC development evidence: all evaluation streams lost after costs',fontsize=14,fontweight='bold')
-    fig.supxlabel('57 separately capitalized mandates per seed/cost • reused development data • cash HOLD = 0',fontsize=10)
+    axes[1].set_ylabel('Mean net USDT per reset mandate')
+    fig.suptitle('BTC development evidence\nAll evaluation streams lost after costs',fontsize=16,fontweight='bold')
+    fig.supxlabel('57 separately capitalized mandates per seed/cost\nReused development data • cash HOLD = 0',fontsize=11)
     fig.savefig(output/'btc-comparison.png',dpi=180)
     plt.close(fig)
     print('Wrote chart and derived CSV from saved result.json')
