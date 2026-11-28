@@ -18,7 +18,7 @@ This proposal becomes executable only after readiness_review.json approves the c
 
 **Expected Evidence:** Six exact 1,048,576-step endpoints; six passing 262,144 prefix comparisons; 384 verified pairs; 108 unique streams plus 18 reload repeats; per-seed primary economic/support decisions and separately labelled within-arm budget response, costs, drawdowns and eligible-entry telemetry. No probability or profitability guarantee.
 
-**Approval:** මෙම task එක ආරම්භ කිරීමට ඔබගේ අනුමැතිය අවශ්‍යයි.
+**Approval:** Your approval is required to begin this task.
 
 After approval is recorded against pins.json, the reviewed command is:
 

@@ -16,6 +16,6 @@
 
 **Expected Evidence:** A tested runner, exact initial common-tensor/native pre-learn RNG receipts, family-aware model/normalizer integrity, verified retained control inventories, independently checked generated native-parity/fault-injection tests, source/runtime/data pins, fixed budget origin and accumulated charges, resource forecast, independent readiness review, and a valid final accounting stop after that review. A missing or failing guard yields NOT_READY. No market launch command executes in this task.
 
-**Approval:** මෙම implementation/readiness task එක ආරම්භ කිරීමට ඔබගේ අනුමැතිය අවශ්‍යයි.
+**Approval:** Your approval is required to begin this implementation/readiness task.
 
 The proposed24active-hour allocation begins at the first approved implementation action and includes later execution/readout/review if separately authorized; it does not reset on failure. Independent review and final stop must leave at least43,200seconds before any future market launch. This approval request is distinct from the current completed design authorization. No training follows automatically from implementation success.

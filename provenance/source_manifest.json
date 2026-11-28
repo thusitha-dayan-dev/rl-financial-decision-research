@@ -1,7 +1,7 @@
 {
   "export_date": "2026-11-28",
   "origin_visibility": "private",
-  "scope": "Selected working-tree source and text evidence, not a complete repository or a single historical commit.",
+  "scope": "Selected source and text evidence; five historical approval passages translated into English. original_sha256 identifies pre-translation bytes where present; sha256 always identifies current published bytes.",
   "files": [
     {
       "path": "archive/artifact_contract.py",
@@ -2905,8 +2905,10 @@
       "path": "archive/versions/version4.117_ema_budget_runner/next_decision.md",
       "original_path": "versions/version4.117_ema_budget_runner/next_decision.md",
       "kind": "historical_version_document",
-      "bytes": 2339,
-      "sha256": "8d07f38e9a12d2ddec52123df271c1f367cb46f4d285b15d78897a1d1b123a92"
+      "bytes": 2264,
+      "sha256": "36148768a135e431f97f2c57b00e99d4c4c226e82e4ccbb716d1c12d921fd63e",
+      "original_sha256": "8d07f38e9a12d2ddec52123df271c1f367cb46f4d285b15d78897a1d1b123a92",
+      "transformation": "English translation of historical approval sentence; meaning and other content preserved."
     },
     {
       "path": "archive/versions/version4.117_ema_budget_runner/progress.md",
@@ -3871,8 +3873,10 @@
       "path": "archive/versions/version4.150_state_memory_recovery/recovery_plan.md",
       "original_path": "versions/version4.150_state_memory_recovery/recovery_plan.md",
       "kind": "historical_version_document",
-      "bytes": 5474,
-      "sha256": "2a5a6015953d0b678d79521d9b1f487e6080aca04defd3dd5308fe2d0739a7f1"
+      "bytes": 5399,
+      "sha256": "c64ac3db030909f12ca4901f8ac420c4fbceabffe3eb42783322e21630c28b6f",
+      "original_sha256": "2a5a6015953d0b678d79521d9b1f487e6080aca04defd3dd5308fe2d0739a7f1",
+      "transformation": "English translation of historical approval sentence; meaning and other content preserved."
     },
     {
       "path": "archive/versions/version4.150_state_memory_recovery/report.md",
@@ -3885,8 +3889,10 @@
       "path": "archive/versions/version4.151_state_io_recovery/budget_amendment.md",
       "original_path": "versions/version4.151_state_io_recovery/budget_amendment.md",
       "kind": "historical_version_document",
-      "bytes": 3493,
-      "sha256": "94d110893c5fbda02a5feb54f860f288244f143f86b5876801780cbcab1a6d88"
+      "bytes": 3434,
+      "sha256": "eda484decf1cac3f902d5294f00786c06828f8b13a5a9e0d0e25095719a34fd4",
+      "original_sha256": "94d110893c5fbda02a5feb54f860f288244f143f86b5876801780cbcab1a6d88",
+      "transformation": "English translation of historical approval sentence; meaning and other content preserved."
     },
     {
       "path": "archive/versions/version4.151_state_io_recovery/implementation.md",
@@ -3941,8 +3947,10 @@
       "path": "archive/versions/version4.153_market_baseline_priority/next_decision.md",
       "original_path": "versions/version4.153_market_baseline_priority/next_decision.md",
       "kind": "historical_version_document",
-      "bytes": 2562,
-      "sha256": "77689aef959bbe2e196f533cc8debb69fd9cdedc95509eff0290751a5b524e50"
+      "bytes": 2487,
+      "sha256": "c0878e849e8a30af3e9c77d9e6dc1bb70c018489379f69981a1de3b06a29f0dd",
+      "original_sha256": "77689aef959bbe2e196f533cc8debb69fd9cdedc95509eff0290751a5b524e50",
+      "transformation": "English translation of historical approval sentence; meaning and other content preserved."
     },
     {
       "path": "archive/versions/version4.153_market_baseline_priority/progress.md",
@@ -3990,8 +3998,10 @@
       "path": "archive/versions/version4.154_market_frontend_design/next_task.md",
       "original_path": "versions/version4.154_market_frontend_design/next_task.md",
       "kind": "historical_version_document",
-      "bytes": 2505,
-      "sha256": "44e7a0ec8c5a276022983d6ee3e07a208768b8215d2a4651c606a3e97d2c73e3"
+      "bytes": 2430,
+      "sha256": "d4c923bd240fe9130a89f53fa2902f4096c20ff557f1948734bb29a6ebcb83f4",
+      "original_sha256": "44e7a0ec8c5a276022983d6ee3e07a208768b8215d2a4651c606a3e97d2c73e3",
+      "transformation": "English translation of historical approval sentence; meaning and other content preserved."
     },
     {
       "path": "archive/versions/version4.154_market_frontend_design/progress.md",

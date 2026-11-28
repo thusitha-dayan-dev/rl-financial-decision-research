@@ -106,7 +106,7 @@ Start with the [source guide](docs/SOURCE_GUIDE.md). Key entry points:
 - [Original simulator](archive/trading_env.py), [mandate adapter](archive/research/reward_alignment_execution/adapter.py) and [next-close timing](archive/research/ppo_quarter_hour_detail/timing.py).
 - [Hourly/quarter-hour history encoder](archive/research/ppo_quarter_hour_detail/policy.py).
 
-Historical documents retain their original wording and links. Old “next” instructions, optimistic intermediate claims and launch commands are historical context; the [current conclusions](docs/CONCLUSIONS.md) govern interpretation. Links to excluded private artifacts may not resolve in this export.
+Historical documents retain their original wording and links except for five approval passages translated into English; see provenance/english_translation.json. Old “next” instructions, optimistic intermediate claims and launch commands are historical context; the [current conclusions](docs/CONCLUSIONS.md) govern interpretation. Links to excluded private artifacts may not resolve in this export.
 
 ## Verification and limitations
 

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-28",
+  "scope": "User-requested English-only public text. No Python source changes; original private documents preserved. Historical approval text is documentary, not a current approval request.",
+  "files": [
+    {
+      "path": "archive/versions/version4.117_ema_budget_runner/next_decision.md",
+      "original_sha256": "8d07f38e9a12d2ddec52123df271c1f367cb46f4d285b15d78897a1d1b123a92",
+      "published_sha256": "36148768a135e431f97f2c57b00e99d4c4c226e82e4ccbb716d1c12d921fd63e",
+      "change": "English translation of historical approval sentence; meaning and other content preserved."
+    },
+    {
+      "path": "archive/versions/version4.150_state_memory_recovery/recovery_plan.md",
+      "original_sha256": "2a5a6015953d0b678d79521d9b1f487e6080aca04defd3dd5308fe2d0739a7f1",
+      "published_sha256": "c64ac3db030909f12ca4901f8ac420c4fbceabffe3eb42783322e21630c28b6f",
+      "change": "English translation of historical approval sentence; meaning and other content preserved."
+    },
+    {
+      "path": "archive/versions/version4.151_state_io_recovery/budget_amendment.md",
+      "original_sha256": "94d110893c5fbda02a5feb54f860f288244f143f86b5876801780cbcab1a6d88",
+      "published_sha256": "eda484decf1cac3f902d5294f00786c06828f8b13a5a9e0d0e25095719a34fd4",
+      "change": "English translation of historical approval sentence; meaning and other content preserved."
+    },
+    {
+      "path": "archive/versions/version4.153_market_baseline_priority/next_decision.md",
+      "original_sha256": "77689aef959bbe2e196f533cc8debb69fd9cdedc95509eff0290751a5b524e50",
+      "published_sha256": "c0878e849e8a30af3e9c77d9e6dc1bb70c018489379f69981a1de3b06a29f0dd",
+      "change": "English translation of historical approval sentence; meaning and other content preserved."
+    },
+    {
+      "path": "archive/versions/version4.154_market_frontend_design/next_task.md",
+      "original_sha256": "44e7a0ec8c5a276022983d6ee3e07a208768b8215d2a4651c606a3e97d2c73e3",
+      "published_sha256": "d4c923bd240fe9130a89f53fa2902f4096c20ff557f1948734bb29a6ebcb83f4",
+      "change": "English translation of historical approval sentence; meaning and other content preserved."
+    }
+  ],
+  "verification": {
+    "text_files_scanned": 1048,
+    "sinhala_unicode_matches": 0,
+    "source_manifest": "passed",
+    "headline_evidence_hashes": "passed"
+  }
+}

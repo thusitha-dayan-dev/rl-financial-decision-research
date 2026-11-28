@@ -2,7 +2,7 @@
 
 This timeline explains the evolution of the work, rather than presenting a sequence of increasingly profitable models. The selected records contain dated milestones from **19 September to 17 November 2026**, plus earlier undated version records. Public packaging occurred on **28 November 2026**. Exact start/end dates are not invented for undated stages. Dates inside market datasets are not research execution dates.
 
-Use the [version catalogue](VERSION_CATALOG.md) for the original stage documents. The archive retains proposals, incidents and historical next-step text unchanged; those are not the current queue. [Current conclusions](CONCLUSIONS.md) take precedence when interpreting the final state.
+Use the [version catalogue](VERSION_CATALOG.md) for the original stage documents. The archive retains proposals, incidents and historical next-step text, with five approval passages translated into English; those are not the current queue. [Current conclusions](CONCLUSIONS.md) take precedence when interpreting the final state.
 
 ## Early development — v1 through v3, exact dates not established here
 

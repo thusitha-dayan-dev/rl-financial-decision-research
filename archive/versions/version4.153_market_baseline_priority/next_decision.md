@@ -16,6 +16,6 @@
 
 **Expected Evidence:** One independently reviewed protocol with exact prior-work overlap, frontend-only package treatment, matched unchanged task/settings, parameter/initialization/RNG limitations, an explicit retained-control reuse or rejection proof, numerical transition/opportunity/seed/evaluation/time/storage budgets, fixed relative and absolute economic/risk decisions, and a justified PROCEED or REJECT result. Reject if matching, resource feasibility or decision value cannot be established. No automatic alternative experiment on rejection.
 
-**Approval:** මෙම task එක ආරම්භ කිරීමට ඔබගේ අනුමැතිය අවශ්‍යයි.
+**Approval:** Your approval is required to begin this task.
 
 Approval is requested because the user previously required explicit approval for each newly selected research task. The current authorized evidence review is complete. An approval here covers only this design and its independent review, not training, model replay, protected-data access or production modification.

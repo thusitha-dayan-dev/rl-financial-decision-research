@@ -1,6 +1,6 @@
 # Historical version catalogue
 
-This is an inventory, not a count of successful experiments. Versions include designs, fixes, incidents, recoveries and readouts. Original prose is preserved unchanged, including superseded claims and historical next-step instructions. Read [current conclusions](CONCLUSIONS.md) first. Undated stages are intentionally not assigned invented dates. Data dates inside reports are not necessarily execution dates.
+This is an inventory, not a count of successful experiments. Versions include designs, fixes, incidents, recoveries and readouts. Original prose is preserved, including superseded claims and historical next-step instructions, except for five approval passages translated into English as recorded in provenance/english_translation.json. Read [current conclusions](CONCLUSIONS.md) first. Undated stages are intentionally not assigned invented dates. Data dates inside reports are not necessarily execution dates.
 
 | Version / stage | Original documents |
 |---|---|

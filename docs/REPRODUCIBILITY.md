@@ -2,7 +2,7 @@
 
 ## What can be reproduced publicly
 
-1. Verify original source/report byte identities with `python scripts/verify_export.py`.
+1. Verify published source/report byte identities with `python scripts/verify_export.py`.
 2. Read and verify the structured headline evidence with `python portfolio/research_summary.py --verify`.
 3. Run the feature/environment tests and a bounded generated-data PPO demonstration described in the root README.
 4. Rebuild the BTC comparison chart from the included saved aggregate result using `python scripts/plot_results.py` after installing `python -m pip install -e ".[charts]"`.
@@ -17,7 +17,7 @@ The manifest maps exported working-tree bytes to original paths. It is not a cla
 
 | Evidence | What it supports | What it does not support |
 |---|---|---|
-| SHA-256 equality | Export matches the selected original bytes | Correct economics or scientific independence |
+| SHA-256 equality | Export matches its published hash; original hashes are retained for translated files | Correct economics or scientific independence |
 | Unit / smoke checks | Tested software behavior on generated inputs | Reproduction of historical market performance |
 | Saved market readouts | Reported development outcomes under the recorded recipe | Untouched out-of-sample confirmation |
 | Synthetic learning controls | Ability to learn the supplied artificial structure | Existence of a real-market edge |
@@ -32,3 +32,7 @@ Generated runs store their own dependency versions and checkpoint digest. CPU tr
 ## Data and licensing
 
 No raw/processed market datasets, private model binaries, credentials or environment files are part of the public package. The original reserved-data gates are unchanged. Public availability of source does not by itself grant a reuse license; this release has no open-source license file. The repository owner can choose a license separately.
+
+## English translation update
+
+Five historical approval passages were translated into English on 28 November 2026. The source manifest records `original_sha256` for their original private-file identities and `sha256` for the current public bytes. All other original exports remain unchanged. See [translation record](../provenance/english_translation.json). No scientific result, gate or Python implementation changed.

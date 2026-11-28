@@ -22,4 +22,4 @@ Scientific ceiling remains3600seconds with280.9362015already charged, leaving at
 
 Preserve all reviewed predecessor source/reports/models/evidence and completed initial42 bytes. Reuse unchanged scientific/I/O tests and independent readiness scope, but test/review the new accounting limit and carry binding; do not rerun mechanical model tests or train initial42. Final authorization must bind the exact new limit/origin, reviewed source/runtime, approval, retained evidence and a fresh final stop. Only one controller and sequential workers; no automatic scientific retry, budget enlargement or partial resume. No holdout/September/VAL, collector restart, live orders or production changes. Full results review remains mandatory.
 
-**Approval:** මෙම නිශ්චිත5400-second budget amendment එකට ඔබගේ අනුමැතිය අවශ්‍යයි. Current approval explicitly allows no resource extension; continuation alone does not silently amend that limit.
+**Approval:** Your approval is required for this specific 5,400-second budget amendment. Current approval explicitly allows no resource extension; continuation alone does not silently amend that limit.
