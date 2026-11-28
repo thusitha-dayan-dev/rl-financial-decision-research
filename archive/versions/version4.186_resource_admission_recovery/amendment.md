@@ -1,0 +1,15 @@
+# Bounded preworker resource admission — v186
+
+Authorization: latest user instruction to inspect and perform the necessary work follows the explicit bounded CLOSE completion decision. This operational amendment must receive independent final review before execution. Original v179 scientific protocol, thresholds, transition budgets, rewards, models, seeds, sampler and objective remain unchanged.
+
+Two reviewed attempts stopped between complete reference jobs at the6GiB preworker memory floor. Neither started a fit. Six complete references are preserved under two original contracts. Later30second observational sample found8.175–13.191GiB availableRAM,commit>=32.622GiB and a read-only Git diff resident peak5.023GiB. This supports availability variability; it does not prove exact failure-instant process causation. No system service/browser termination or global Git configuration change is introduced.
+
+Selected operational change: before scientific job reservation or process creation, allow host physical/commit availability to recover while no scientific worker runs. Keep original6GiB floor. Only the typed host-memory insufficiency is waitable; disk<6GiB,storage>2GiB,controller/worker memory>4GiB,integrity/boot/ownership errors remain immediate failures. Existing3GiB ongoinghost check and4GiB child ceiling remain stop conditions, with no retry.
+
+Resource admission checks every5seconds only while blocked, not task-level model polling. After a blocked interval, require two successive successful snapshots five seconds apart before admission. If initially ready, proceed without an unnecessary delay. Recheck after cooling before reserving a job. This is not an assurance against later memory drops.
+
+Cumulative resource admission waiting across launcher/controller/all jobs is capped at1800seconds. Persist spent waiting/status/numericphysical+commit measurements on each poll; never reset the cap. Interrupted WAITING or EXHAUSTED state denies relaunch. No model/environment/count reservation is made while waiting. All waiting is included in absolute-origin active accounting and may bring cooling due; it is never silently classified as cooling or refunded. Healthy fitting has no elapsed timeout; this cap applies only to absence of resources before a worker exists.
+
+Retain six completed references from v184/v185,with original paths,contracts and reviewed hashes; execute only96fresh jobs (12references+6fits+24policies+12reloadrepeats+42actionreplays). New2063616native/121344settlements/<=7680Adam,retained26160/1536/0,combined2089776/122880/7680. All18reference gates still precede fitting. No extra readiness fits,modelloads or environmentprobes.
+
+One reviewed fresh successor launch only. New failure preserves evidence and stops; do not create another automatic recovery loop. The post-result strategic decision remains bounded: reviewed synthetic learning evidence can guide a next discussion,not authorize a new market study or profitable-deployment claim. User action-expansion/PPOcustomization ideas remain deferred candidates.

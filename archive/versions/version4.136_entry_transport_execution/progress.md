@@ -1,0 +1,11 @@
+# v136 completed-work ledger
+
+COMPLETE — approved6synthetic fits, fixed evaluation/replay/readout and independent final saved-result review all complete. Decision PARTIAL_TRANSPORT_WITH_UNRESOLVED_GATE_FAILURE. [Report](report.md), [independent review](independent_final_review.md), [next decision](next_decision.md).
+
+Verified6exact262144/16update endpoints;24initial/final pairs (12new/12inherited),60passes,12exactreloads and48unique trace-bound replays. All95source22runtime198baseline175readiness719completion hashes verified. Independent reviewer recomputed491520saved evaluation rows including literal fees/funding/rewards/equity/DD and fixed gates. All six treatment signal means/capture/support pass; paired improvement and null gates pass. Four DD-only stream failures:42sampled,43both,44sampled. No full success or BTCprofitability/rootcause claim.
+
+Training entry support:4096eligible transitions/262144=1.5625%,1280Adamsteps/fit. Saved native masks/prefixes, exogenous path/RMS digests and aggregate entry telemetry consistent. Full training per-transition entry alignment cannot be independently reconstructed because those raw masks were not saved; reviewed runtime assertions/mechanical tests support it. No new inference/model deserialization/optimizer/simulator work in final review. Completed scoped review stays completed with these explicit limitations.
+
+Computation ended2026-10-17 23:31:04Asia/Colombo (~80m38s after launch). No owned Python controller/workers now. Final chargedactive8526.576/21600seconds includes all2914.8159928carried debt and180seconds retained closure reserve; no debt reset/refund, no cooling boundary reached. Final physical storage/checks in closure_verification.json. Heartbeat rl-pilot PAUSED after reviewed completion. Existing monitor may remain open read-only.
+
+Exact135roots/oldstop preserved in baseline_mapping; exact136launchroots/ledger in closure_baseline_mapping/preclosure_baseline; reviewed report draft preserved before scope clarification. Original source/pairs/results and historical negative gates unchanged. No new study, automatic retry/extension, market/protectedTEST/September data, collector, production change or order. Current next decision is CLOSE_THIS_REGISTERED_RECIPE_WITH_PARTIAL_BENEFIT; NO_PROMOTION, not further training.

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scope": "Internal generated/native/saved-result checks; not independent review",
+  "rows": 10744,
+  "cells": 36,
+  "unique_timestamps": 8551,
+  "repeated_timestamp_memberships": 2193,
+  "positive_wait_constant_direction_cells": 1,
+  "budget": {
+    "phase": "isolated branch outcomes",
+    "replay_steps": 350208,
+    "branch_steps": 579702,
+    "elapsed_seconds": 414.1544700999948,
+    "peak_rss": 915795968
+  }
+}

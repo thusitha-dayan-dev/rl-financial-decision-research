@@ -1,0 +1,11 @@
+# Exact reward-pressure diagnostic
+
+User requested stronger evidence on collapse onset and a possible reward-code defect. Existing log-equity and rule-policy checks already passed. The new discriminator is the complete request tree, including costly delayed requests, on the current three-transition synthetic task, plus the actual saved GAE recurrence from the recent frozen rollouts.
+
+Enumerate all 27 WAIT/LONG/SHORT request triples for every one of the existing 128 fit cases (32 backgrounds, paired cues and coins), signal/null and base/stress. Fixed ceiling 41,472 native environment transitions; zero policy calls or optimizer updates. Use the unchanged wrappers and no market data. Retain rewards, equity, ledger aggregates, execution identities and source hashes. Check the reward/equity and terminal cash identities as execution integrity checks; these do not newly prove real exchange costs.
+
+Before reading results, define two ideal logit perturbations at a uniform independent policy: a common WAIT bias and a cue-signed LONG-minus-SHORT shift. Compute exact derivatives of expected discounted return both for the first request and all three requests using the complete tree and categorical score functions. Compare correct/wrong/WAIT first-action values with uniform suffixes. Verify derivatives against centered finite differences on the saved tree. These ideal categorical controls are not the actual network initialization or its PPO/Adam update.
+
+Interpretation: a positive useful-cue derivative and a positive common-WAIT derivative can coexist. That would establish competing local directions in this specific objective, not a reward-sign error or proof of the mechanism causing a trained network to collapse. If the correctly timed planted cue is not positively rewarded, or ledger/reward/GAE identities fail, stop and diagnose that concrete mismatch. No new fit or reward replacement follows automatically.
+
+Check saved GAE recurrence for six frozen rollouts on internal rows with known next values/episode starts. Exclude the final row of each environment because the last bootstrap value was not saved; report that boundary explicitly. Verify values and returns as float32 quantities with tolerance 2e-6. Prior negative market gates and the running market recipe remain unchanged.

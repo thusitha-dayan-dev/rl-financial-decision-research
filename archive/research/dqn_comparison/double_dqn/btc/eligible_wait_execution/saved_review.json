@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "Same-agent saved review using CSV/math.fsum implementation; not independent reviewer",
+  "rows": 10744,
+  "cells": 36,
+  "checked": [
+    "completion/source hashes",
+    "hash sampling and weights",
+    "membership/horizon coverage",
+    "cash/fees/funding identities",
+    "weighted means and hindsight",
+    "fixed step budgets"
+  ],
+  "verification_source_sha256": "c35eb6c637f17d36efde5c6197b83e8ad9e75ff9ea19a863d97d3d28063dc6d6"
+}

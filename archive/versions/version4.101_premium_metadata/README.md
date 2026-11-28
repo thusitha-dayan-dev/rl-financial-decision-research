@@ -1,0 +1,25 @@
+# v4.101 — Historical premium metadata audit
+
+2026-10-13. The bounded audit is complete: **all 47 expected monthly BTCUSDT 15m premium-index archive keys and their checksum keys are present for January2020–November2023.** Decision: metadata available; feature quality and predictive value remain unverified. No archive bodies or market API payloads were opened.
+
+The accepted family is `premiumIndexKlines`. The official tooling README's `download-futures-premiumPriceKlines.py` link returned404, and the corresponding `premiumPriceKlines`2020 listing was empty. The alternative named in the official REST documentation, `premiumIndexKlines`, has the exact required archive keys. No script was downloaded and executed. The saved successful utility source was inspected only as text.
+
+## Evidence and scope
+
+- Four complete year listings establish47 archive/checksum key pairs. Advertised ZIP sizes total2,984,328bytes, approximately2.98MB. This is compressed storage size, not live traffic or a promised download size.
+- Three fixed boundary/middle archives (2020-01,2022-01,2023-11) responded to HEAD. Their checksum text is syntactically valid and matches expected filenames. **No ZIP SHA was verified**; that requires a later authorized payload download.
+- 13 requests,34,611 response-body bytes, approximately45.18seconds from initial request budget start to last request start. One404 is retained. No retries or redirects followed. Request/byte budgets passed; the original ledger did not record finish timestamps, so it does not independently certify total wall completion. The last batch tool invocation completed in6.13seconds, far below the remaining deadline. HTTP header/TLS/network overhead is not included in the body-byte count.
+- Full2023 listing includes December archive/checksum names. These are metadata-only exposure, excluded from the47 selected objects. No December checksum or payload was requested. Boundary-month payload parsing is not approved by this result alone.
+- Current data-manifest metadata confirms TRAIN **close-decision** timestamps2020-01-27 00:00 through2023-11-11 18:15 UTC. January/November monthly files extend beyond that permitted feature interval, so a constrained reader is necessary before any row use.
+
+[Metadata summary](metadata_summary.json), [request ledger](metadata/requests.json) and the locally saved metadata bodies support this result. The catalogue was queried at [Binance's public-data bucket](https://s3-ap-northeast-1.amazonaws.com/data.binance.vision?prefix=data%2Ffutures%2Fum%2Fmonthly%2FpremiumIndexKlines%2FBTCUSDT%2F15m%2FBTCUSDT-15m-2020&max-keys=1000). Naming was cross-checked against [official Binance market-data documentation](https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data) and the [official archive-tooling README](https://github.com/binance/binance-public-data/blob/master/python/README.md). Archive storage dates/ETags do not authenticate real-time availability, data correctness or causal publication.
+
+## Decision
+
+The metadata condition supports preparing the [zero-fit feature-quality protocol](quality_protocol.md). It does not pass that protocol, establish usable complete rows, or permit fitting/trading. The next implementation is a constrained checksum-verified TRAIN-only reader plus causal-feature quality checks under that protocol; its implementation/test/source review must complete before row access.
+
+No production source/configuration changed. Historical models, outcomes and manifests are preserved. The collector remains stopped, TEST/September remain reserved, VAL is not used, and no live orders are authorized. The old exact neural/tree recipes remain closed. There is no training command for the user now.
+
+The version-local client is an audit aid, not a production data downloader. Six focused guard/budget tests failed before implementation and passed afterward. Review found the original socket timeout was set once, permitting a final operation to return after the deadline without rejection. Exact used client/test bytes are preserved under baseline; no requests were repeated. Two regression tests reproduced this issue, then the client was hardened with per-read remaining-time limits, rejection of late open/read responses and finish timestamps. These are acceptance checks, not hard OS/DNS cancellation guarantees. Historical request receipts were not rewritten. Fourteen focused tests pass after the fix. Full research/training tests were not rerun for this isolated stdlib utility. Final independent scope and closure are in the review/verification receipts and [ledger](progress.md).
+
+The timeout hardening was made **after** the13-request run and verified offline only. A follow-on closed-HTTPResponse socket access issue in that hardening was reproduced with real stdlib Content-Length, chunked and EOF response fixtures, then fixed before any further request. Original network evidence remains bound to baseline/metadata_client.py; the repaired client was not used to rerun the audit.

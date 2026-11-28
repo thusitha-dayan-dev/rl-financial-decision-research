@@ -1,0 +1,13 @@
+# Approved same-study guarded recovery
+
+User “karanna” approves the proposed15-hour available allocation and same-study integration/readiness/launch. Fixed cumulative ceiling164310.4575602563 = reviewed v161 closeddebit110310.45756025631 +54000. No debt refund. A180-second orientation charge and120-second conservative postclosure verification/handoff charge are billed inside that allocation. Whole elapsed work continues through setup, startup probes, reviews, controller/worker overhead, saved readout and closure; exclude only recorded cooling.
+
+Unchanged: firstfit reserve43200 =3*7200+21600; everyfit7200cap; beforefit7200*remainingfits+21600;4GiBuniquephysical artifacts including all prior155through162 stages and selected retained artifacts;6GiBhostphysical/commit/disk beforeworkers,3GiBongoinghost,4GiBworkerRSS/private;5activehours/20minutes recordedcooling. Coolingbase71820.13065843022 is the recorded v159 pause anchor; already overfivehours, so mandatoryinitial20minutes. No retrospective sleep/idle credit.
+
+Exactly3 previouslyunstarted simple seeds42/43/44 at1048576transitions/64updates,36uniqueevaluations+9repeats; retained3customcontrols and51passes. Originalv154 economics/objective/observations/sampler/normalization/sourcefamily/seeds/gates unchanged. Noadditional experiment, heldoutaccess, production change, collector restart or liveorders.
+
+Integrate v161 worker startup repair, and explicitly address the newlyfound nested data configuration authorization call using alreadyverified launch metadata under the audit. Full predecessor/source/runtime verification remains before audit activation in each worker. Audit remains strict, no broad ancestor read permission. Scientific function/source equivalence must expressly allow only startup/authorization plumbing differences, never disable matching wholesale.
+
+Readiness may perform nonlearning startup verification using real source/runtime imports and approved TRAIN/transform hash/configuration, without model/environment creation, policy inference, step or optimizer calls. Existing generated46/4 andthreeinitialization proofs remain reused; no rerun scientific mechanical quota. Pure regressions use dummy fixtures and real nested call logic. Actual authorization-bound probe must succeed after finalstop and beforelaunch; its entiretime remains billed via poststopinterval.
+
+One guardedcontroller after independentreadiness/exactstop/binding. Missing/stalebudget/source/runtime/resource evidence blockslaunch. Any new failure preserves evidence and stops; noautomaticretry, partialunitresume or furtherbudgetextension. Scientificconclusion requires independent savedresult review. No profitpromise.

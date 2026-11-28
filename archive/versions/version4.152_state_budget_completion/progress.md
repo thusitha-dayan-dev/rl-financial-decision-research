@@ -1,0 +1,15 @@
+# v152 budget completion ledger
+
+Exact5400s extension approved by user. All75v151closurefiles verified; roots preserved. Wholecarry43395.5552541+30orientation, total48795.5552541; science280.9362015/3600. Retained32initial42hardlinks. Implementation complete;3pureaccountingtestspass, prior13puretests/scientificcontrols reused.196source/input+1807runtimepins. IndependentnarrowreadinessPASSED; onecontrollerlaunched.
+
+Operationaldiff only total-limitparameter, exactclosedcarryverification, successorstorage/duplicateprocesspaths. Scientificbridge/probe/instrument/atomic_io/readout identicalv151. Freshfinalstop/binding thenonecontroller, fivefreshremaininganchors. Existingreadonlyretainedguard protectsinitial42. No automaticretry or budgetreset.
+
+Launch2026-10-19 10:45:58Asia/Colombo: controller36440, initialworker8300 initial43. Finalpinsf8b2a00f9f087d71343a545af89bb0de81a338941ef8fdb48f148b54f989d270;stope21eaeff3adb03d0fef34fc85e0b1b5f03a5675c58744c762057f702a8ed3fdc; remainingwhole5244.2457atfinalstop. No duplicate, allguards passed. Retainedinitial42notretrained.
+
+Execution COMPLETE2026-10-19 11:05:23local. Fivefreshanchors plusretainedinitial42 all16384steps/80Adam/points0,1,5,10. Cumulative110160reservations/480Adamexact; nofailure or ownedrunner. Currentexecution1169.1488865seconds; combinedscience1450.085088withdebt. No recordedmemoryguardviolation/IOretry. Savedreadout runonce:LOW_EFFECT_AT_TESTED_ANCHORS; all6supportpassed.
+
+Independent resultverifier executed aftercompletion/readout and PASSED:196sourceinput+1807runtime,197completionfiles,57/48/86/75closurechain,32retainedlinks and36oldfailedinventory verified; exactsavedgeometry/arithmetic/gates reproduced. independent_saved_checks.json SHAe07965c89a567f5cd904851d32f3533a1360ec49e3c73867f8e43a356fc12253. Supplemental480native-minibatch geometry/mask reconstruction also passed. Required independent_result_review.json COMPLETE and hash-binds finalreport,nextdecision,readout,summary andchecks. OriginalreadoutPENDINGmarker superseded by this separate receipt without rewriting scientific output. Noextra modelreplay,environment orAdam used inreadout/review; disclosedruntime assertions remain correctly scoped.
+
+Scientificdecision:CLOSEboundedstalenessbranch;NO NEW EXPERIMENT SELECTED. Existingloweffectscope doesnotproveallhistoricalstatesirrelevant oridentifyprimaryBTClossrootcause. Priornegativeeconomicgates preserved. Currentqueue is next_decision.md, nothistoricalproposals. Userhasnocommandtorun. Actualcompletionevent fixes scienceend; wholeanalysis/reviewchargeduntilclosure.
+
+Finalclosure: rootREADME/status coherent, heartbeatPAUSED after reviewedcompletion; closure_budget.json records fullcloseddebit and explicit30ssealing allowance within48795.5552541approvedtotal. Sciencefixedatcompletion1450.085088seconds, not later review walltime. stage_completion.json seals allcurrentversionfiles and roots. Existing baseline mappings preserve all predecessors; no pending mandatory review, new fit or production task. Larger profitability objective remains unresolved.

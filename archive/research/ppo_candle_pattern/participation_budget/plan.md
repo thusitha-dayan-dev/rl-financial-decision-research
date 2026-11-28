@@ -1,0 +1,5 @@
+# Equal continuation of both participation targets
+
+Continue the six synthetic actor/Adam endpoints at update 1,280 for exactly 1,280 further full-batch updates per copy. The only scored endpoint is 2,560. The original summed target comes from participation_only/reset, the best-side target from best_side_target/output. Use their exact 256-row fit inputs, labels and optimizer configuration. Require exact starting probabilities on all four banks and correct Adam state counters. Preserve predecessor files. No threshold selection, extension or extra fit.
+
+At probability above 0.50 predict ENTER. Each evaluation bank must have at least 75% entirely correct four-chart groups separately for profitable ENTER and no-edge WAIT. Each seed must pass all three banks. A consistent arm requires all three seeds. Compare within-arm change and the two arms at equal budgets. Also report pooled chart/group counts and fit behavior. The three reused evaluation banks support a developmental synthetic comparison. Direction, joint policy cash and market transfer are outside this measurement.

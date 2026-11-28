@@ -1,0 +1,15 @@
+# v148 implementation details before execution
+
+The v147 scientific rules are unchanged. Order: initial42/43/44, final42/43/44. The inherited ordinary EntryActorPPO.train method is called unchanged. Buffer iterator exhaustion marks a completed epoch; native KL break does not exhaust the iterator and does not create a point receipt. Instrumented optimizer calls reserve quota before execution. Probes use independent buffers and restore Python/NumPy/torch RNG and every module's mode.
+
+The original eight-env sampler starts from ordinal0 for each fresh diagnostic, seed42/43/44, TRAIN fit rows[0,73133). Existing source model policy and Adam tensors are loaded exactly; disposable environment/RMS evolve under the inherited recipe. This is a fresh local update, not reconstruction of a historical intermediate rollout. Weights reset to each saved anchor; _n_updates/num_timesteps do not affect the constant original schedules. Original pair files stay immutable.
+
+The recorded normalized observations and collector states are captured before native flattening. Prefix reference uses eval-mode feature extraction and actor/critic LSTM, from reset and BEFORE each observation. Suffix starts are detached. Fixed old behavior probabilities and per-minibatch all-valid advantage normalization supply the original clipped surrogate. Cut exposure includes all valid rows of a cut-origin sequence. Zero advantages are inactive; ambiguous ratio flips never count toward the screen.
+
+Probe suffixes vectorize native recurrence after applying first-row reset masks. Native padding has no interior resets; otherwise abort. This avoids a Python loop per padded timestep; it changes no training code. Generated tests require native value/logprob parity at1e-5 and zero-update probability parity. Frozen policy weights, recorded raw normalized inputs, fixed old layouts, paired trace outputs and summaries are retained for result replay. Prefix state arrays can be reconstructed and are not duplicated at every point.
+
+Fixed dropout seed:148000000+epoch*100000+trace*10000+layout*100+batch. trace0 is eval,1/2 are paired train traces. Each branch begins from identical torch RNG; all process RNG is restored afterward. Eval prefix is shared by both train traces. Reset-aligned layout is separate from scientific exposure denominators.
+
+Whole-task4h from existing budget_origin including the first failed generated shape check; scientific execution1h; minimum75min before launch;1GiB artifacts;128 generated steps/16 mechanical Adam currently consumed, ceilings256/32. All six anchors single attempt. CPU one worker at a time,2GiB RSS/private worker cap,>=3GiB available at launch and>=1GiB while running. No five-hour cooling due. Controller stops its owned worker if budget/storage/memory fails. No partial resumption or automatic retry.
+
+Mechanical first attempt exposed a one-dimensional env-change broadcasting error before any Adam. Fixed to the native[N,1] shape; its64 generated transitions remain charged. Second generated check passed including bitwise policy/Adam/native sampler equality for probed versus unprobed ordinary updates. Independent readiness still required.

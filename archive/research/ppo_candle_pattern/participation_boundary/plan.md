@@ -1,0 +1,5 @@
+# Frozen participation curves
+
+Use both target conditions and all three saved update-2,560 local actors. Supply exactly the eight causal relative log closes from the fixture shape. Sweep 140 equally spaced amplitudes from 180.5 to 319.5 basis points and both excursion orders at every amplitude. The midpoint grid avoids the fixture's exact 250 bps floating-point boundary. Below 250 bps the fixture calls for WAIT, above it for ENTER. Verify all grid inputs differ from the previously scored banks at actor precision. Replay saved synthetic input scores for implementation parity.
+
+Keep the model rule P(ENTER) > 0.50. Record both probabilities, every decision flip in each ordering, matched-pair disagreements and the counts of early and late entries (below-boundary ENTER and above-boundary WAIT, respectively). If there is a single WAIT-to-ENTER crossing, report its two adjacent grid points. Edge-censored or multiple crossings must be shown as such. Do not infer population frequencies from the equally weighted grid. This is a frozen binary action test on the visible candle inputs. No optimizer, new fit, payout simulation or live data.

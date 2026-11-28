@@ -1,0 +1,9 @@
+# Single next decision
+
+**Do not launch.** Independent code/readiness review passed, but the mandatory final-manifest closure was interrupted beyond its900-second allowance. Following the approved conservative rule, all unresolved time is charged; current reserved-closure debit180284.887702465, remaining53480.602099374, below54000 first-fit reserve. See closure_recovery/accounting.json and independent review. Earlier handoff debit and launch proposal are superseded; preserved exact copies remain in closure_recovery/baseline.
+
+The next worthwhile task is a narrow resource amendment and successor readiness, with separate approval; no new scientific experiment. A possible3600-second additional allocation would restore margin, but is NOT authorized or applied. Do not change the scientific protocol, seeds, models, PPO, observations, costs, data access, gates, reserve floors or failed-attempt charges. The new ceiling would require version-local source updates and independent binding review before a later exact launch approval. Do not execute current pinned code under a fabricated higher budget.
+
+The unchanged objective is completing v154: three fresh simple seeds42/43/44 at1048576transitions/64updates each,36new evaluations+9repeats, retaining3customcontrols/51passes. This remains unanswered; readiness is not new market or profitability evidence. No repeat optimizer/reward/entropy study is justified.
+
+Task: resource-only successor readiness. Priority: High. Thinking Level: High. Training Required: No. Code Changes: Yes, version-local budget/orchestration bindings only, following separate approval. Expected evidence: independently verified full carried debt, unchanged scientific source identities, enough first-fit reserve after all preparation, exact new stop. Approval required because current fixed ceiling cannot be enlarged automatically. No automaticretry, collector, protected-data or live-order access.

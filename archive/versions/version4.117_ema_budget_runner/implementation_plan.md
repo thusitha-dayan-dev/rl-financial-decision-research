@@ -1,0 +1,11 @@
+# EMA longer-budget runner implementation plan
+
+Execute inline using executing-plans and tests first. Spec: ../version4.116_ema_budget_design/protocol.md and bound design_review.json. User approved this implementation; market fit remains unapproved. Version-local isolation in current workspace preserves untracked pinned models; no production edits.
+
+1. safety.py: source loading/hash guards, scientific recursive comparison and direct ZIP optimizer/tensor + pickle normalizer reference inspection under all-RNG guard; bounded atomic I/O and24h/4GiB/5h20m cooperative budget. Tests: mutations rejected, RNG restored even on failure, cooldown deferred to safe boundary, final cap, matrix arithmetic.
+2. runner.py: reuse pinned113recipe/core/save/evaluate and115observational hooks; Monitor checkpoints/prefix validation at completedupdates. Tests: short-vs-long prefix and uninterrupted-vs-instrumented continuation identical including futureactions/tensors/optimizer/RMS/recurrent/buffer/env state; actualCPU and availableCUDA synthetic paths.
+3. evaluation.py: wrap original evaluator to record probabilities/reasons/opens once, native accounting/termination unchanged. Tests: instrumented/plain allfour cost/modes exactly equal; adverse terminal retained; fixed108/126matrix and unchangedprimary/separatetemporal gate.
+4. Six-cell synthetic lifecycle with6reference prefixes, all64logicalrollouts percell at reducedrolloutlength,384pairs,108unique126passes, cooldown clock fixture; no marketpayload. Inspect source inventories/runtime/guarded TRAIN hash only for readiness; no TRAIN payload or model inference.
+5. Seal code/test/smoke/design/input pins, exclusive run/noresume, explicit executionapproval gate, safe detailed watcher. Independent implementationreadiness review; fix findings andrerunnecessarytests. Preserve roots/updateledger/README, provide one reviewedcommand andETA, requestactualmarketbatchapproval only afterreadiness.
+
+No newmarketstudy untilseparateapproval. Tests may fit synthetic fixtures only. Required review covers checkpoint boundary, RNG restoration, evaluation isolation, source/data gate sequence, budget failures and telemetry causallimits. Do not interpret smoke as marketlearning evidence.

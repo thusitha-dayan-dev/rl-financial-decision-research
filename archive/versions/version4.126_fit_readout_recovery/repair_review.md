@@ -1,0 +1,11 @@
+# v4.126 independent repair readiness review
+
+APPROVED / REVIEW COMPLETE, zero blockers. Scope: operational saved-output finalization only under the existing v124 protocol, v125 approval and unchanged shared active budget. No new inference, fitting, selected-result retry or scientific change.
+
+The saved traceback confirms a fresh-controller process-local initialization omission: v125 finish calls verify_pair, whose transform identity lookup requires the configured transform. Worker evaluation had configured it; the controller had not. Independently reran the focused test reproducing the missing-transform failure and proving configure_inputs(payload=False) precedes finish; passed. This exposes a gap in the original readiness test coverage: single-pass smoke did not exercise fresh-controller finalization. It does not invalidate the completed frozen-policy passes.
+
+Inspected finalize.py: guarded existing TRAIN identity hash and pinned transform configuration occur through the original configure_inputs with payload=False, followed by the existing saved-output finish checks. No dispatch, evaluate, model prediction or fitting path is called. Exclusive successor output and hardlinks preserve the 36 immutable unit files; the inherited finalizer only reads those units and writes successor summaries/status/completion. Failures preserve evidence and reject any completion receipt. Readiness process inventory showed no active study Python process.
+
+Independently verified all 288 incident-inventory file hashes, original source/readiness/reuse pins, predecessor manifests, exact 36 unit receipts and 54 recorded passes. Original v125 completion is absent and its stopped status/traceback remain evidence of the incident. Original files, code and budget snapshot stay unchanged. The successor Budget uses the same existing origin and 7200 active-second cap, writes its own budget state and counts combined old/new physical artifacts once by file identity under the original 1 GiB allowance.
+
+The repair is approved only for the exact file hashes in repair_review.json. Final result/accounting/interpretation review remains pending until successful saved finalization. No scientific success or profitability conclusion follows from this repair approval.

@@ -1,0 +1,65 @@
+{
+  "title": "Reinforcement Learning Financial Decision Research",
+  "status": "Experimental - profitability not established",
+  "evidence_date": "2026-11-17",
+  "publication_date": "2026-11-28",
+  "conclusion": "Completed BTC Double DQN evaluations lost after costs. Synthetic action learning and engineering verification do not establish market profitability.",
+  "results": [
+    {
+      "label": "BTC DQN training transitions per seed",
+      "value": 1000000
+    },
+    {
+      "label": "BTC DQN seeds",
+      "value": 3
+    },
+    {
+      "label": "BTC DQN after-cost losing evaluation streams",
+      "value": "18 / 18"
+    },
+    {
+      "label": "Original mandate paths verified in WAIT diagnostic",
+      "value": 342
+    },
+    {
+      "label": "Sampled eligible WAIT memberships",
+      "value": 8197
+    },
+    {
+      "label": "Executed entry memberships",
+      "value": 2547
+    },
+    {
+      "label": "Stress WAIT cells with both constant sides negative on average",
+      "value": "9 / 9"
+    }
+  ],
+  "limitations": [
+    "Already consumed development periods, not fresh confirmation.",
+    "Shared timestamps, seeds, costs and overlapping horizons are not independent observations.",
+    "Isolated branch cash is not a sequential portfolio return.",
+    "Independent review remains pending before promotion."
+  ],
+  "evidence": [
+    {
+      "path": "archive/research/dqn_comparison/double_dqn/btc/progress.md",
+      "sha256": "cf743c661b92b3ec9286fe823405f65c272191a71c067e3cafb089c6f5082064"
+    },
+    {
+      "path": "archive/research/dqn_comparison/double_dqn/btc/eligible_wait_execution/report.md",
+      "sha256": "64d5dca088b33d20ad6efde0a757e3f9bf1fe283beedf21dbd2ed4e858f97412"
+    },
+    {
+      "path": "archive/research/dqn_comparison/double_dqn/btc/eligible_wait_execution/verification.json",
+      "sha256": "4e182931a4dc8e28ab1d335cbb645d9e252fb3defa1b99a462995334d20dd726"
+    },
+    {
+      "path": "archive/research/dqn_comparison/double_dqn/btc/eligible_wait_execution/saved_review.json",
+      "sha256": "286ca40d6aac469ee6edde14c43a4d8b47f51401bd04e081dd61ab6e00ac6231"
+    },
+    {
+      "path": "archive/research/options_expiry_feasibility/report.md",
+      "sha256": "b7b9bf7831ea949ab63e53442e3dd90647f3576d03fad84601dffbb7a9966284"
+    }
+  ]
+}

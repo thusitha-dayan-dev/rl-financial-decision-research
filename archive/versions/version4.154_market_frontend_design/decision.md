@@ -1,0 +1,13 @@
+# Design decision
+
+Recommendation: **PROCEED_TO_SEPARATE_IMPLEMENTATION_READINESS** for the fixed retained-control protocol, contingent on the independent design receipt. This is not launch readiness or training authorization. The final independent verdict is recorded in independent_review.json; draft/preliminary advice alone is not approval.
+
+The new question is meaningful and unperformed: current ordinary market PPO with the custom frontend versus the existing lossless simple Padding frontend, with common native initial backbone tensors and unchanged market task. Existing synthetic learning differences motivate this diagnostic, while negative supervised transfer and original market losses limit expectations. Neither a successful fit nor positive BTC returns is promised.
+
+Three retained custom controls are sufficient as the fixed comparison family **if** the source/runtime/input identities, native pre-learn initialization/RNG and saved result contracts satisfy the protocol's mechanical readiness conditions. The old initial full-weight digest alone does not prove RNG reconstruction. This design makes the missing runtime proofs explicit; it does not assert that they have already passed. If they fail, reject launch under this protocol. No automatic extra custom fits or alternative design are authorized.
+
+Prospective work after future approvals: three fresh simple fits at1,048,576steps each and45new evaluation/repeat passes. Reuse three completed custom fits and51original evaluation/repeat/HOLD passes. Total prospective ceiling24activehours across implementation, execution and review; perfit2activehours;6hoursnonfit reserve;4GiBunique physical artifacts. Before firstfit, at least12activehours must remain after the independent readiness review and final accounting seal. Readiness must validate storage/resource forecasts, not assume simple is faster or cannot crash.
+
+The interpretation is conditional on these three historical initializations and the native global-RNG algorithm, with frontend-induced stochastic/trajectory differences. It is adaptive consumed-development evidence, not independent confirmation, default simple-initialization superiority, individual component attribution, or a primary historical root-cause proof.
+
+No other research branch is queued by this decision. Preserve all earlier negative gates and the closed v152 budget. The only proposed next task is version-local implementation/readiness in next_task.md, requiring explicit user approval. Market execution requires a separate later approval bound to exact reviewed pins and final accounting stop.

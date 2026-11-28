@@ -1,0 +1,63 @@
+# v164 proposed resource amendment
+
+Status: DESIGN ONLY; see design_review.json for the independent review disposition. This document grants no execution or resource extension. Decision sought: PROCEED TO SEPARATE IMPLEMENTATION/READINESS, not launch.
+
+## Evidence and purpose
+
+The original [v154 protocol](../version4.154_market_frontend_design/protocol.md) still asks whether the existing simple Padding frontend improves ordinary market PPO relative to three retained custom controls. That question remains unanswered. [v163's reviewed incident](../version4.163_frontend_fit_cap_incident/report.md) established a resource-planning failure: the 7,200-second fit guard stopped simple42 after 58/64 updates, 950,272 transitions. It saved no updated model/optimizer checkpoint or final pair. This is not new negative evidence about representation learning or profitability.
+
+[Evidence](evidence.json) preserves the source hashes and summary. The last ten update mtime gaps have median 137.172519 seconds, giving a full-fit planning proxy of 7,999.871868 seconds. Mtime proxies are neither exact optimizer timings nor an upper bound. The 6,768 memory samples stayed within running limits; they do not prove continuous memory safety. Historical custom-fit timing underestimated this particular simple fit; its cause cannot be attributed to architecture or hardware from these observations alone.
+
+New work resolves only operational completion and terminal accounting. It does not repeat reward, entropy, optimizer, synthetic-control or recurrent-state experiments. It introduces no new scientific hypothesis, checkpoint selection or economic threshold.
+
+## Fixed scientific scope and restart semantics
+
+Preserve v154 sections 1–8 and all scientific source identities: exactly three fresh simple fits, seeds 42/43/44, 1,048,576 transitions and 64 complete updates each; maximum 5,120 native Adam calls per fit. Fresh initialization uses the existing reviewed original-tensor/RNG/reset contract. No model-state transfer from the failed fit. Its initial pair is step zero; telemetry cannot restore unsaved learned weights, optimizer, live environment and recurrent state.
+
+Preserve three retained custom controls and 51 passes; execute only 36 new final-policy evaluations and nine exact repeats. Combined evidence remains 96 passes (72 policy, 18 repeats, six HOLD). Reuse existing generated readiness proofs; any new accounting tests must be pure mocked-clock/process/file tests with zero model/environment transitions and zero Adam calls. Do not rerun market readiness probes without separately specifying and obtaining authority for that access.
+
+The failed 950,272 transitions and 4,640 reported Adam calls remain historical failed-attempt charges, not completed scientific units or a quota refund. The prospective recovery would add at most 3,145,728 training transitions and 15,360 Adam calls. The recorded v162 counts plus the prospective maxima sum to 4,096,000 transitions and 20,000 Adam calls, but these are NOT cumulative upper bounds: interrupted/unwritten v162 progress is unknown. Conservatively reserve the full original v162 authorized 1,048,576 transitions / 5,120 Adam calls for failed-attempt inventory, yielding 4,194,304 transitions / 20,480 Adam calls including the prospective recovery. This does not claim that all those failed-attempt steps occurred. Preserve earlier historical attempts separately. No automatic retry, partial-unit resume, extra seed, custom refit, GPU change, changed PPO recipe, reward, normalization, sampler or feature is allowed.
+
+## Proposed numerical allocation (requires separate approval)
+
+| Item | Proposed active seconds | Meaning |
+|---|---:|---|
+| Each fit | 10,800 | Worker startup through durable saved completion, excluding only recorded cooling |
+| Three fit reservations | 32,400 | Three full per-fit caps |
+| Non-fit reserve | 21,600 | Evaluations, repeats, controller overhead, saved-result verification, independent review, failure cleanup and closure |
+| Minimum before first fit | 54,000 | 32,400 + 21,600 |
+| Implementation/readiness envelope | 10,800 | All preparation, pure tests, independent readiness review, binding and launch overhead before first fit |
+| Total proposed additional allocation | 64,800 | 18 active hours, a ceiling rather than an ETA |
+
+Before every fit require `remaining >= 10800 * remaining_fits + 21600`; remaining_fits includes the fit about to start. This is 54,000 / 43,200 / 32,400 seconds for fits 1/2/3. All intervening overhead is charged. The 21,600 is a reserved allowance within the whole limit, not a second grant. Readiness must leave the full first-fit reserve after independent review and final authorization binding; otherwise DO NOT LAUNCH. If overhead makes a later reserve fail, stop without redistributing or extending the allocation.
+
+10,800 seconds gives approximately 35% headroom over the observed 8,000-second fit projection. It is a bounded planning choice, not evidence that all seeds must finish. Planning estimate after readiness: `3*8000 + 45*(2*88.66498017311096) + 3600 = 35579.848216` active seconds (about 9h53m). The evaluation term uses the prior worst observed evaluation proxy doubled; the 3,600 term is an estimate for remaining supervision/review, not a review limit. Retained evidence is not replayed. With mandatory initial cooling and one further break, the estimate is about 10h33m wall time; startup variance, further cooling, review delays and interruptions may add time. Recompute ETA from actual completed units after launch. Do not advertise the 18-hour ceiling as completion time.
+
+Historical closed debit is **165,537.3870336564**, including the already recorded **1,226.929473400116** overrun; preserve it without refund. This design's separately recorded elapsed work and closure allowance are added in `design_closure.json`. A future proposed origin is that design's closed carried debit, and the prospective ceiling is `origin + 64800`. This proposal does not retroactively authorize the old overrun or start spending the proposed allocation. Implementation may begin only after explicit approval of its scope and allocation; launch requires a later exact-hash approval after readiness. No work between a sealed stop and launch can disappear: record, charge and reseal it.
+
+## Prospective accounting and terminal-state amendment
+
+This explicitly changes only the future open-session lifecycle in v154 section 9. Past waiting remains charged under its original rule. Future execution and post-run review have separate append-only accounting sessions under the same cumulative ceiling, with no overlapping double charge and no erased gap while work is active.
+
+1. An OPEN execution session charges startup, workers, imports, supervision, saves, cleanup and durable terminal receipt creation. Only logged cooling is excluded. A single owner prevents duplicate session/controller creation. Use monotonic elapsed time in the same boot; persist wall/boot identity for conservative recovery when continuity is lost.
+2. On scientific/resource/runtime failure, prohibit subsequent jobs, terminate only owned descendants, verify their exit, preserve partial artifacts and write an atomic terminal receipt. It must bind launch/source/protocol/session identities, failure event, last successful ledger position, final resource/storage observation, cleanup result and execution debit. Update mutable status to FAILED; never edit immutable predecessor status to disguise its history.
+3. Closure is accepted only after all owned processes are absent and a durable self-consistent receipt exists. Account through the complete receipt/closure transaction with a pre-reserved bounded closeout allowance; any work exceeding that allowance reopens a charged successor session. The receipt is an accounting closure, NOT an independent scientific pass. Require independent validation later. If cleanup, atomic replacement or receipt validation fails, record UNKNOWN/UNCLOSED and fail closed; never infer closure from a missing PID, folder or stale status.
+4. After a valid closure, idle waiting for the user's next interaction is not execution time. Opening post-run analysis/review starts a new charged session from the exact execution debit, covering all analysis, reviewer waits, edits and final sealing. No worker may restart from this session. Its own sealed stop is required before any further idle exemption. A controller crash, machine sleep or power loss without valid closure conservatively charges the unresolved interval until independently reconciled; never backdate closure merely to save budget.
+5. Reserve at least 300 seconds of the remaining non-fit allowance for cleanup and accounting closure; refuse nonterminal work when that reserve would be consumed. Require a bounded 120-second owned-process cleanup attempt within that reserve. If an OS failure makes cleanup or closure exceed the reserve, record all excess, prohibit work and report the blocker; do not cap the ledger at authorization. Independent review has no right to refund prior failed work.
+6. Normal success similarly closes execution only after supervised finalization and owned-process exit. Completion arrays and immutable completion hashes remain distinct from mutable status/budget. Later independent review and documentation remain charged, mandatory and separate from computational completion.
+
+Pure readiness fault tests must cover success/failure, invalid/stale/partial receipts, duplicate close attempts, orphaned child, status replacement denial, interrupted closure, clock/boot discontinuity, cooling exclusion, tail overrun and failure before fit startup. Verify exact conservation, no automatic retry, no debit reset, and correct exclusion of only demonstrably closed idle intervals. Implement only version-local orchestration/accounting changes; independently diff inherited scientific functions unchanged. Implementation failure is NOT_READY, not permission to bypass a guard.
+
+## Other limits and monitoring
+
+Keep the 4 GiB unique physical artifact cap across all included predecessor/recovery/readiness/control artifacts, counting hardlinks once and copies separately. Original conservative full-output bound 2,256,157,239 bytes plus v163's measured 215,993,959 bytes is 2,472,151,198 bytes (intentionally double-counts some retained inputs as conservative planning). This leaves about 1.70 GiB before 4 GiB, not a fresh measurement or guarantee. Before launch recompute actual physical use plus bounded future output including new logs/baselines and failed artifacts. Maintain at least 6 GiB destination free space; do not delete previous evidence to fit.
+
+Preserve worker RSS/private <=4 GiB, host physical/commit >=6 GiB before each worker and >=3 GiB during work. One controller, one fresh worker per unit, no concurrency. Carry existing cooling debt; require a recorded initial 1,200-second break before the first new worker, then 1,200 seconds after every 18,000 active seconds. Closed idle is not assumed to discharge cooling debt. Memory guards do not guarantee crash prevention.
+
+Write failure/success status immediately through the supervised lifecycle and show it in a requested local monitor. Do not claim immediate Codex push notification: the current heartbeat is paused and ETA scheduling cannot receive an arbitrary filesystem event. If launch is approved, schedule the next assistant check at estimated batch completion plus ten minutes; keep unchanged-state checks quiet. The terminal receipt prevents a delay in that check from leaving a *successfully closed* execution session charging overnight. A missing receipt still conservatively charges; no hidden exemption. Do not restart the collector or alter unrelated processes.
+
+## Decision and approval boundary
+
+PROCEED to separate version-local implementation/readiness if independent design review passes. REJECT launch if matching, source identity, preserved evidence, terminal accounting proof, memory/storage or first-fit reserve cannot be verified. A future cap failure is INCOMPLETE_INTEGRITY_OR_BUDGET and requires a new decision, not another automatic extension.
+
+Keep v154 economic/support/absolute gates and previous negative findings unchanged. No partial performance conclusion, primary-root-cause claim or profitability promise. Implementation/readiness approval does not authorize training. After implementation review, seal its final accounting stop and obtain separate launch approval bound to the exact stop, source/runtime/data pins, protocol/amendment and budget origin. This design does not supply a runnable training command.

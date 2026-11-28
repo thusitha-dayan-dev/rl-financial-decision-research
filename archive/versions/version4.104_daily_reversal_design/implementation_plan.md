@@ -1,0 +1,11 @@
+# Implementation plan for the daily reversal probe
+
+Goal: turn protocol.md into one reproducible no-fit replay after independent design and implementation readiness reviews. Implement inline in a successor version; independent agents review under requesting-code-review. Existing user authorization covers this research work, without relaxing its readiness gates.
+
+1. Copy frozen v4.104 protocol and pins into a successor baseline. Preserve current root bytes before updating continuity. Version-local `daily_reversal.py` owns pure array functions (daily records, arms, schedule, ledger, metrics and screen). Version-local `runner.py` owns guarded data access, pins, budget, receipts and no-overwrite. Avoid importing legacy experiments with top-level loaders. Reuse only the pinned research_access guard.
+2. Write synthetic tests first; demonstrate expected failure, implement minimal code, then verify all relevant tests. Fixtures explicitly distinguish day-open from completed-close index, exclude current day from the30day median, exercise consecutive entries with closing funding ownership, compare reference-notional cost formulas with direct signed-cash arithmetic. Mutating future values cannot change earlier decisions. Fold transitions never carry positions.
+3. Pin data manifest, registry, guard, all code/tests, protocol and runtime. Validate one exact TRAIN path. Independent readiness reviewer checks input lineage, numerical recipe, timestamp coverage, costs, all42cells and no protected reads. No actual outcome replay before approval.
+4. Once ready, inspect processes and execute one run within30minutes. Save allowed input hash before read; source fingerprint; frozen signals/schedules before payoffs; both-cost results; literal verification; completion hashes. If interrupted, preserve partial output and explain stage; do not blindly rerun.
+5. Request independent final review without new model fits/network. Update root README/status and ledger with one current conclusion; preserve earlier failures. Stop if support/economic gate fails. A positive lead permits design discussion only, not automatic PPO/holdout/live access.
+
+This is a complete implementation specification, not a claim code or replay already exists. v4.104 itself is design-only; current ledger is the execution authority rather than these future steps.

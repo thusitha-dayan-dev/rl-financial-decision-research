@@ -1,0 +1,31 @@
+# Independent v158 failure review
+
+Reviewer: `/root/v158_failure_review`. Disposition: scoped failure diagnosis and candidate review PASS; no launch readiness or retry authorization. The original comparison is `INCOMPLETE_INTEGRITY_OR_BUDGET`, with no architecture-effect or profitability conclusion.
+
+## Blocking findings for recovery
+
+The original 86,400-second allocation cannot support recovery: independently reconstructed open-session debit was 70,684.33915521507 seconds, leaving 15,715.660844784928, below the unchanged 43,200-second first-fit reserve. Charging continues through final review and closure. A candidate code correction does not release a retry, reduce old debt, change scientific gates, or amend the ceiling. The proposed 54,000 seconds of future available allocation requires an explicit amendment with its cumulative ceiling bound to the exact closed debt; this review does not approve that allocation.
+
+The candidate is a copied lifecycle module importing original safety bindings. It is suitable for separately authorized recovery implementation, not a wired successor or launch-ready runner. Future readiness must bind successor paths, source/runtime/data identities, the retained controls, budget and cooling, independent review, and exact launch authorization. Physical storage accounting must include all successor and baseline artifacts; the original helper enumerates v155/v156/v157 and retained evidence, not v158. No new scientific replay was performed or authorized.
+
+## Independently verified evidence
+
+I reran all six pure tests using the same Python 3.14.6 executable as the failed worker. All passed; output is `independent_pure_tests.log`. The tests invoke the actual pinned watchdog with controlled process ownership and a shared `os.path.exists` override. Original watchdog exits 70 with the exact saved cleanup error under the override, and survives without it. Candidate survives the false marker, but exits for a real marker, wrong owner, and PermissionError. Real process termination is replaced with a recording callback; no model/environment is imported or stepped.
+
+Installed `Path.exists` delegates to `os.path.exists`; installed `Path.stat` delegates to `os.stat`. v113 `FrameEnv` patches `trading_env.os.path.exists` while constructing the in-memory environment, modifying the shared module function. The v155 adapter inherits this constructor through v121 RiskEnv. The candidate diff only adds the stat-based marker helper and changes the watchdog call. It introduces no scientific RNG consumption or reward, observation, action, optimizer, architecture, or economics changes. Non-absence filesystem errors now fail closed rather than being suppressed by exists, an intentional safety semantic change.
+
+The nine-file failed inventory matches exact current membership and hashes. No cleanup marker is present; worker receipt says exit70, ended true, cleanup blocked false, no cleanup errors or unreaped child. All 18 saved resource samples obey caps/floors. The original controller and worker identities are absent from actual processes; no other Python process was present during my observation. These facts are observational and do not prove unsampled resource behavior or an instruction-level historical thread schedule.
+
+The simple_42 directory is empty, no completion/model/normalizer/trace artifacts exist, and stdout is empty. Frozen fit control flow requires initial artifacts before the FIT print and learn call. This supports setup failure before learning under that code and retained artifacts. The failure produced no completed fit or evaluation and provides no market-learning evidence. The original historical thread overlap was not traced; reproducibility and matching source/error make the stated interaction a strongly supported causal explanation. Smaller generated construction shortening overlap is plausible, not a measured explanation of earlier test timing.
+
+I verified all 70 preserved baseline hashes, all 35 source identities from the readiness review, all 21 launch-review bindings, and the original controller binding to fit_session. See `independent_review_checks.py` and `independent_review_checks.json` for reproducible checks, timestamps, exact identities, source diff, process observation and arithmetic. Original readiness reviews remain completed within their historical scope; the newly exposed interaction is a specific coverage gap, not a reason to repeat all old scientific studies.
+
+## Closure decision
+
+Preserve the original controller-bound fit_session byte-for-byte. A successor closed-accounting receipt is acceptable when it verifies the exact reviewed closure script/report/inventory/baseline/session bindings, confirms no owned processes and intact failed inventory, and charges the original conservative open-session formula through review plus a bounded finalization allowance. It must record old ceiling, exact debt, original session hash, review hash, no retry, and no debt refund. A successful separate tail verification is required; a partial closure or overrun is not a completed stop. The final JSON receipt records approval of the exact reviewed closure method, not evidence that closure has already executed.
+
+The source-reviewed method uses original Budget.state without Budget.check writes, takes the maximum wall/monotonic elapsed interval, retains existing carry, grants no new cooling credit, and adds a conservative 60-second closure tail. The future accounting authority must explicitly reference the successor receipt; the old session intentionally remains open as immutable historical input and must not be mistaken for an active fit or silently edited.
+
+## Limits
+
+No market payload, model, protected outcomes, or scientific imports were accessed. Existing saved mechanical usage remains 46 transitions/4 Adam calls; the six regression tests add none. Model/RMS/array contents and all 1,807 runtime bindings were not independently reverified in this incident review. Original scientific results and negative gates remain unchanged. Sampled resources, pure mocked watchdog checks, static control flow, and source hashes retain their separate evidential scopes. No collector or worker was restarted, no process killed, and no live order or production change authorized.

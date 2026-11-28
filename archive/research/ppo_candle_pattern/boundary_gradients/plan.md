@@ -1,0 +1,7 @@
+# Does the full fit batch correct premature ENTER?
+
+At the six frozen update-2,560 supervised actor endpoints, use each actor's original target, 256-row fit batch and carried Adam state. Focus on fit charts with amplitude in [2.22%, 2.50%) and a current erroneous ENTER. Partition the loss into these errors, all other no-edge rows, and profitable rows. Divide each component by 256 so the gradients add to the full gradient. Check that sum against independently differentiated whole-batch loss.
+
+Measure each raw gradient's first-order effect on the mean entry logit of the focused errors. Negative means pressure toward WAIT. Compare the full response to the error-only response, and identify which other partition offsets it. Also calculate a single prospective Adam update for error-only and full gradients with identical original moments, clipping, weight decay, step counters and hyperparameters. Evaluate hypothetical tensors functionally. Report probability changes, threshold flips and effects on the existing sub-boundary grid, conditional on a premature ENTER before the step. No persistent parameter update or training trajectory. Adam scenarios are nonlinear and cannot be added like raw gradients.
+
+This concerns the participation-only objectives on this synthetic fixture. A full response favoring WAIT is compatible with slow correction at this endpoint. A reversal supports interference locally. Neither sign establishes the cause of the entire training path. The completed BTC range re-entry decision remains closed.

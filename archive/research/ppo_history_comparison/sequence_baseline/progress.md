@@ -1,0 +1,5 @@
+# Direct PPO history comparison
+
+The first fit (seed 42, current-only) completed 1,048,576 steps and 64 optimizer updates. Both saved model/normalizer hashes match fit.json. The first deterministic evaluation completed 1,024 steps, including internal ledger checks, and saved its NPZ trace. JSON publication failed on a NumPy float32 trade entry price. No later cell was started. No paired performance finding yet.
+
+The user approved the one-mandate amendment and requested a visible monitor. Controller 4820 launched on GPU. The replay passed the exact action, equity, reward and funding comparison. The recovered ledger was saved and checked, and 3 of 114 evaluation mandates had published ledgers at this snapshot. The controller proceeds through the remaining five registered fits and their evaluations. The read-only monitor follows the recovery worker. The cumulative work ceiling is 6,992,896 market transitions. Cooling carries forward. Final results are pending. [Live state](run/status.json) · [Protocol](protocol.md) · [Preserved launch documents](evaluation_incident/launch_baseline/mapping.json).

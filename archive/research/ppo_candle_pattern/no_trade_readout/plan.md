@@ -1,0 +1,7 @@
+# Can the saved predictions identify entries worth skipping?
+
+Use the six saved later seed/block readouts from the stateful BTC study. Their predictions were fitted on block 1 and use only information available before entry. All 861 selected states are the recognition population; the 540 original entries are the population for a WAIT overlay. Keep the actor as primary, with recurrent and extractor reported for comparison. No new fit or threshold search.
+
+For each state the actual no-trade label is true if neither side earned strictly positive bounded net value. Rank by minus the larger predicted side value and flag WAIT when that larger prediction is at most zero, the original readout threshold. Measure AUC, flag precision versus prevalence, and recall by seed/block. Low expected value on both sides is a proxy for the no-trade label, not a fitted probability of it.
+
+Only veto native entries that meet the WAIT rule. Calculate simulated losing USDT avoided, winning USDT forgone, and remaining net on the original visited states. Compare uplift with skipping the same number of entries randomly within each mandate: use its exact conditional expectation. Require AUC above 0.5, precision above prevalence, and greater savings than matched random skips in both blocks for every seed before treating this score as a consistently informative filter. Report positive net separately. These are descriptive checks on reused development blocks and do not estimate the full trajectory of a new policy.

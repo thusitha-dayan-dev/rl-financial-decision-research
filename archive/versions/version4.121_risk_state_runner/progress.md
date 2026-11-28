@@ -1,0 +1,17 @@
+# v121 completed implementation ledger
+
+Current: IMPLEMENTATION AND SYNTHETIC READINESS COMPLETE. Independent source-bound review approved with no unresolved blockers. Market launch is NOT authorized or started. Single next decision: separately approve the fixed risk-state ON/OFF comparison in next_decision.md. All four implementation-plan tasks completed; historical task-state text in the pinned plan is superseded by this ledger.
+
+Completed: four causal risk fields; equal81input routing; original77 channels/hardclip EMA and native economics preserved; strict pair/schema/arm identity; completed-update checkpointing; single-forward entry/field telemetry; fixed6cell/108stream matrix; fresh-process workers, exclusive ownership, approval/source guards and durable24h/4GiB budget with5h/20mincooling.
+
+Verification:19 targeted tests pass in tests_green.log. Generated fixture smoke passed in465.06seconds:6fresh32-step CPU fits,24pairs,108unique streams/126passes,18exactreload repeats,6fielddiagnostics,120fresh worker receipts. Reduced32step/8step-rollout lifecycle is software verification, not million-step market learning. Synthetic INSUFFICIENT_SUPPORT is not a market result.585.07seconds including conservative prior-test allowance used of1800seconds. No market payload/historical model load, protectedoutcomes, collector or orders.
+
+Resolved: unique test filename avoids legacy113 import collision; worker argument count corrected after failing regression; independent review identified disabled-normalization acceptance, reproduced and fixed with strict norm_obs/rewardclip guards. These new implementation defects do not explain historical losses.
+
+Review: readiness_review.md/json approved and bound57source/runtime files plus706sealed synthetic files. Independent checks include reconstructed result, all6training/108evaluation field summaries and encoding/action alignment. Reviewer saved its complete review before final chat delivery hit a usage limit. Coordinator separately validated review/report hashes, all pins/completion files, recomputed artifacts and absence of study processes/market launch (coordinator_verification.json). Review scope is complete; excluded market/GPU/forced-OS-failure tests were not claimed.
+
+Effective configuration: maker.0002/taker.0005, cooldown48, trailingfreeze48,3x,oneposition,.08margin,zeroentryshaping/partialfill,historicalfunding. pins.native_config records original defaults before inherited FrameEnv overrides; effective_environment_audit.json records actual generated environment. Both arms use_soft=False. No production edits.
+
+Remaining: whether this field family improves development economics. Readiness does not establish loss causation, market edge or profit. Actual guarded TRAIN/transform hashes and flat-risk preflight remain mandatory at approved launch. CPU smoke does not validate1M GPU resources. Prior14-18wall-hour estimate is provisional;24active-hour cap remains binding. No repeat entropy/critic/optimizer/EMA studies, new collection or arbitrary sweeps.119NO_CONSISTENT_IMPROVEMENT and114INSUFFICIENT_SUPPORT unchanged. Failure of the prospective fixed gate closes this family comparison.
+
+Continuity:120root bytes preserved in baseline_mapping.json;119manifest19files verified via120baseline and120manifest14files via121baseline. Existing113progress working-tree modification predates this task and was not edited here. RootREADME/status coherent; finalmanifest seals closure. No heartbeat started/resumed. Next market task needs separate explicit approval (Thinking Level High).

@@ -1,0 +1,7 @@
+# Single current next decision
+
+Allowapprovedv162 controllerPID33252 toexecute registered3simplefits/45passes, beginningwithmandatoryinitialcooling19:53:29–20:13:29Oct20. Do notlaunchduplicate, changepinnedfiles, retryfailedunits orstartnewresearch. Alreadyapprovedwork continues; no renewedpermissionneeded.
+
+NextscheduledcheckOct21 05:15Asia/Colombo usesconservativeETA05:05+10min. Read actualprocess/status/budget/cooling/logs ratherthaninferringfromfolders; reviseETAusingcompletedjobtimings. Oncompletion verify/reuse supervisedresult/finalization, all6retained/new endpoints,96passes72policy18repeat6HOLD,literaleconomics/support/gates,fullidentity/budget/storage andindependentfinalreview. Preserveallscientificnegatives andno profitabilitypromise.
+
+Onfailurepreservepartials,confirmnoownedworker,diagnoseandobtainindependentreview; noautomaticretry orbudgetextension. Wholeaccounting mustbeclosedafterreviewratherthanforgotten. Collector/protectedpayload/liveorders remainclosed. Fixedamendmentceiling164310.4575602563 andoriginalperfit/reserve/resource/coolinglimitsapply.

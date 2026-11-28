@@ -1,0 +1,7 @@
+# Frozen WAIT fit versus transfer diagnostic
+
+Use only the three final direct-close actors (seeds 42–44, 32,768 steps) from actor_close_path. Evaluate their first-action distributions on the same 256 fit charts and 288 already-consumed fresh synthetic charts. Exactly 1,632 first-observation decisions, zero training, zero environment steps and no new chart bank. Retrospective labels come from existing branch-cash arrays, never policy inputs. Preserve all previous gates.
+
+Measure WAIT probability, WAIT-minus-best-trade logit margin, selected actions and fully correct grouped abstention separately for trade-worthy and both-losing charts, per seed and bank. Compare with the existing softmax(cash/10 USDT) target. Match regenerated fit closes/group IDs to saved data and fresh actions exactly to the preceding evaluation. Preserve model/scaler hashes and frozen weights.
+
+Interpretation is descriptive. Failure on fit charts demonstrates an in-fit decision deficit already exists. Better fit than fresh performance additionally supports a generalization gap. Good fit with poor fresh performance localizes the visible deficit to transfer. These patterns do not independently identify the cause or license a reward/architecture change. A soft target favoring WAIT is distinct from the combined PPO objective and does not guarantee a trained WAIT action. Produce a figure and saved readout without tuning a threshold.

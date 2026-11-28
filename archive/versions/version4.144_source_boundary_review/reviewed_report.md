@@ -1,0 +1,28 @@
+# Follow-up source-boundary review
+
+**Outcome: no new actionable defect demonstrated in the inspected paths. No follow-up experiment selected.** This completes the user's requested search for a concrete, nonredundant obstruction after v143. It does not certify the whole project bug-free, establish absent market signal, or identify the primary cause of the negative returns.
+
+This was source/report inspection and simple verification of existing JSON evidence. No policy was loaded, no environment was stepped, no dataset payload was read, and no training or production modification occurred. The closed v142 study budget remains closed.
+
+## Candidates examined and their dispositions
+
+| Candidate | Source and existing evidence | Conclusion for the next action |
+|---|---|---|
+| Collector versus optimizer dropout mismatch | `custom_networks.py` uses GRN dropout; `versions/version4.138_market_entry_readiness/entry_policy.py` enables training mode during updates. `versions/version4.11/learning_interactions/report.md`, section 5, already measures the likelihood-ratio mismatch. The earlier `versions/version4.8_dropout_comparison/comparison.md` reports worse final return with dropout off: -27.7082% versus -23.4003%, one older-recipe seed. | Real, previously known interaction; not a newly found defect or established remedy. The older result does not settle every current recipe, but no changed mechanism here justifies repeating dropout-off. |
+| Training resets at 1,024 versus long evaluation memory/account histories | `versions/version4.113_daily_ema_comparison/core.py::FrameEnv` fixes training caps at 1,024; `versions/version4.138_market_entry_readiness/evaluation.py` evaluates a whole block from flat account and zero recurrent state. Crucially, `versions/version4.127_next_learning_decision/decision.md` and `prefix_evidence.json` already examined this concern: 30/36 fitting-window streams lose marked equity within the first 1,024 transitions; six are positive. | This was initially considered as a possible new saved-trace check, then rejected as already completed. Failure only after exceeding the training episode length is insufficient to explain those results. Reset/history distribution effects remain possible; the fixed prefixes are not random training episodes, settled returns, or a causal reset intervention. Do not repeat the prefix extraction or promote episode-length changes as a fix. |
+| Truncation discards positions, fails to bootstrap, or confuses true termination | `trading_env.py::step` distinguishes a sampling cutoff from session/data termination and preserves holdings at cutoff. `selective_normalization.py` preserves the market/account slice contract. `versions/version4.68_reward_pipeline/README.md` and `versions/version4.13_action_mask_pilot/entry_credit_audit/report.md` already test actual normalized terminal observations, recurrent bootstrap and GAE. | No new source discrepancy found. Earlier tests establish their scoped arithmetic/integration; they do not prove economic value accuracy or cover every late trajectory. No new defect justifies another reward/bootstrap test batch. |
+| PPO updates simply do not execute or no value learning occurs | The completed v142 receipts verify six exact endpoints, 64 updates and 5,120 Adam steps per cell. Its `saved_summary.json` already retains final explained variances about 0.688–0.795, alongside the negative economics. | Missing optimizer execution is not supported. Explained variance against bootstrapped targets is not predictive trading accuracy, entry-state calibration or convergence. No deeper-network or extra-step remedy follows. |
+
+## What is new in this follow-up
+
+The work is a source-to-evidence coverage check, **not new experimental evidence**. Nine relevant current source files match the source pins of the completed market study. The current v143 manifest was verified before preserving its root-document bytes. The v142 report/summary still match their independent review receipt. Existing v127 prefix JSON was recounted as 30 negative, six positive and zero zero-valued results; its raw traces were not replayed or independently re-audited here.
+
+The important continuity correction is that the 1,024-step prefix question already has a saved answer in v127. It must not reappear as an unperformed next task simply because later reports retain episode-distribution limitations. Likewise, dropout mismatch is established historical evidence, not a new discovery. See `source_evidence.json` for the precise verification scope and hashes.
+
+## Decision and remaining uncertainty
+
+Preserve v142 **NO_CONSISTENT_MARKET_TRANSPORT**, v143's no-successor decision, and all prior failed gates. Stop this bounded review here. Do not turn the absence of a new defect into another generic design task, speculative architecture change, SMDP wrapper, reset replay, or 2M training batch.
+
+The original objective remains a potentially profitable BTCUSDT Futures PPO. Economically useful information, policy learning and temporal/generalization limits remain overlapping explanations. Current evidence does not select a particular modification that is likely to resolve them. A future task needs a concrete new discriminator, a single justified treatment, a decision-changing measurable outcome and separate approval for training or production changes. There is no new command for the user to run at this stage.
+
+Independent review of this scoped source/evidence assessment is pending until a separate review receipt is recorded. The previously completed v142/v143 reviews remain complete; this review does not reopen them.

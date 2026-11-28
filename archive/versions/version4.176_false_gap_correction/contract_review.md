@@ -1,0 +1,34 @@
+# v176 supporting contract review
+
+**Status: design accepted with explicit boundary requirements; implementation and generated-result review remain separate and pending.** This is a source-only supporting review by `/root/v176_gap_contract_review`. No market data, models, old probe execution, replay, training or production changes were used.
+
+The inspected parent `trading_env.py` SHA256 is `70bbd5c402f760e41a3d87a0adce861441d321d8e7678aacc6a825c895151d95`. I read AGENTS, the data-use registry, current status, v175 ledger/next-decision/source mapping, v156 original environment conclusions, parent costs/close/stop/entry code, and the old `tests/audit_profit_restoration.py` source. v175 already established that the defect remains, its exact current incidence is unrecoverable, and the broad direct-cost envelope is small relative to recorded losses. The genuinely new work is an isolated exact-representation correction and generated boundary/accounting proof, not a profitability explanation or repeated market intervention.
+
+## Minimum safe contract
+
+Only the reason-specific final 1.5 multiplier changes: for `gap_sl`, retain it exactly when represented current raw open is strictly adverse relative to represented prior raw close (`open < prior_close` for long, `open > prior_close` for short). Use the native float32 stored prices without an epsilon, tick threshold, 1-ULP or 2-ULP tolerance. Values converted from those scalars to Python float preserve their represented ordering. Validate raw-price consistency without rounding a mismatched supplied value back to float32 and accepting it.
+
+Keep inclusive protective stop selection, raw-open execution, the `gap_sl` label, stop-before-TP priority, the ordinary stop factor 2, and the separate absolute-gap-greater-than-prior-ATR factor 1.5 unchanged. Opening exactly at the stop is **not** sufficient to remove the surcharge: long prior=101, open=SL=100 and short prior=99, open=SL=100 are genuine adverse gaps and must retain it. Do not require a strict overshoot of the stop, nor require that the prior close be strictly on the safe side; prior close=SL followed by an adverse open also retains it.
+
+The directional predicate removes the reason-specific surcharge for favorable discontinuities too, if an already-breached stop context is supplied. This is broader than equality alone and must be stated explicitly; it is coherent with the proposed "genuine adverse discontinuity" definition. Do not describe the implementation as changing only equality. Do not use an assumed universal prior-close/stop invariant as a new rejection rule: native initial stops are based on adjusted entry fill, while trailing stops are clamped to raw close, and parameterized entry cases need not share the same invariant.
+
+Missing arrays/indices, step zero/out of range, nonfinite or nonpositive relevant prices, invalid direction, raw fill different from stored open, disabled gap handling, or a nonpositive/unhit active stop should raise a clear error rather than silently classify "no gap" and omit the surcharge. Reject before any ledger/cash mutation. The helper need not introduce unrelated trading-model validation. Finite positive stop context and causal indexing are required; future candle close/ATR must not affect the predicate or stop fill costs.
+
+Copying only `_close_position` into a versioned subclass is preferable to temporarily renaming `gap_sl` to `sl`: a wrapper can leave the real-time log with the wrong reason, restore only selected ledger fields, miss future reason-dependent effects, and rely on post-hoc mutation. Bind loading to the exact parent digest, and AST-normalize the copied method after replacing the single amended branch with its original condition to establish complete equivalence. Restrict the expected AST delta to the one call-bearing condition, and independently inspect/test the helper. Do not import or rerun the historical probe: its two-ULP tolerance discards represented genuine tiny gaps, and its main function loads an old model and validation payload.
+
+## Essential generated cases
+
+- Both directions with `stop=prior close=open=100`: protective exit and raw fill remain, extra factor disappears, and ordinary stop/spread/taker fee remain.
+- Both directions with `open=stop=100` and an adverse prior close (101 long, 99 short), plus `prior close=stop=100` and an adverse current open: all retain full original cost.
+- Native `nextafter(float32(100), -inf)` and `nextafter(float32(100), +inf)`: 1-ULP and 2-ULP adverse boundaries retain surcharge, exact represented equality removes it. Separately generated higher-precision values that collapse to equal native float32 prices are equal under the stated representation contract.
+- Adverse gap strictly below, exactly equal to, and strictly greater than prior ATR: preserve the parent strict `> ATR` additional multiplier, including the equal-ATR case.
+- An explicitly constructed favorable open with a stop still hit: verify the declared directional rule and disclose this broader-than-equality edge behavior.
+- Long and short literal fill/cash/fee/funding/quantity tests with nonzero spread, taker fee, signed funding and friction multiplier. Compare unchanged fields separately from economically dependent fill, fee and PnL values; never subtract ledger slippage twice.
+- Parent equivalence for ordinary SL, TP, gap TP, liquidation and terminal close; inherited both-barrier and equal-distance priority; trailing activation and funding ordering; no future-close/ATR leakage into the corrected gap fill.
+- Malformed-context rejection with no cash/history/ledger mutation; exactly matching raw price is accepted, a mismatched higher-precision raw price that would round to the same float32 value is rejected.
+
+An independent hand-computed closure fixture can set raw open=prior close=SL=100, prior ATR=1, spread_pct=.0002, slippage_bps=.0005, taker fee=.0005, friction=1, quantity=2, entry=100, leverage=1, cost_basis=200, entry_fee=.1, funding_paid=.02. Spread=.07, corrected stop slip=.1 and parent slip=.15. Corrected long fill=99.865, exit fee=.099865, gross PnL=-.27, net PnL=-.489865; corrected short fill=100.135, exit fee=.100135, gross PnL=-.27, net PnL=-.490135. Parent net is -.589815 long and -.590185 short. Improvements are .09995 and .10005 respectively because the exit fee also changes. Floating arithmetic assertions need tight, justified representation tolerances; these algebraic expectations must not be computed by invoking the implementation under test.
+
+## Review limit
+
+No causal/economic overreach is required by this repair. The fixed parent/source contract is acceptable subject to the requirements above. This receipt does not pass the future implementation, generated tests, manifest closure, or final independent review, and it does not authorize market replay, training, deployment, collector restart or live orders.

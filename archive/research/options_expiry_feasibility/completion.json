@@ -1,0 +1,19 @@
+{
+  "state": "bounded_prerequisite_complete",
+  "decision": "SOURCE_NOT_ESTABLISHED",
+  "market_execution_ready": false,
+  "pending": [
+    "accessible full primary methods",
+    "reproducible causal signal definition",
+    "source admission and quality audit",
+    "economic testing"
+  ],
+  "files": {
+    "research_status.md": "a568df9e930e9b8422e4cfafbc5579a1442da911421376f3dcb8d33d29c1314a",
+    "README.md": "74664af4cff45086093dc09b137edc19be661ceb70857b5fd8d7e0eb7bf4d5a1",
+    "research/options_expiry_feasibility/progress.md": "0e301e106cf88904777c804abf6baa778e76da6ca0a24d3c6bd59db3bddba252",
+    "research/options_expiry_feasibility/report.md": "b7b9bf7831ea949ab63e53442e3dd90647f3576d03fad84601dffbb7a9966284",
+    "research/options_expiry_feasibility/request_log.json": "286d596a0b1991e14339536595e72a26d3170ff07f1ce1c10e01e18297de6e1e",
+    "research/options_expiry_feasibility/verification.json": "bd52d601a33ad25e423a8e06d4364a4efcb2c94900d19d4bc0c8b5a51f305e87"
+  }
+}

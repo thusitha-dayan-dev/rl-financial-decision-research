@@ -1,0 +1,51 @@
+{
+  "primary_document_requests": [
+    {
+      "number": 1,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326008688",
+      "result": "403"
+    },
+    {
+      "number": 2,
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5012508",
+      "result": "tool inaccessible"
+    },
+    {
+      "number": 3,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1544612326008688/pdfft",
+      "result": "403"
+    },
+    {
+      "number": 4,
+      "url": "https://www.fernuni-hagen.de/bwlbuf/docs/boa_derivatives_conference.pdf",
+      "result": "conference abstract accessible; no full methods"
+    },
+    {
+      "number": 5,
+      "url": "https://doi.org/10.2139/ssrn.5012508",
+      "result": "tool inaccessible"
+    },
+    {
+      "number": 6,
+      "url": "https://dfcrc.com.au/dustin-weiss/",
+      "result": "profile accessible; no manuscript obtained"
+    }
+  ],
+  "primary_document_limit": 6,
+  "discovery_search_queries": [
+    "published title + pdf Weiss",
+    "Weiss Gaudiosi expiration gamma Bitcoin paper",
+    "Delta Hedging and Endogenous Market Manipulation Weiss pdf",
+    "Dustin Weiss 0DTE paper",
+    "Bitcoin return predictability on option expiration days pdf",
+    "0DTE Gambits pdf",
+    "0DTE Gambits ssrn",
+    "Dustin Weiss research options website",
+    "5012508 gamma sample",
+    "0DTE Gambits filetype:pdf excluding scribd",
+    "Bitcoin option expiration site:uow.edu.au",
+    "0DTE Gambits site:ssrn.com"
+  ],
+  "market_data_requests": 0,
+  "market_payload_bytes": 0
+}

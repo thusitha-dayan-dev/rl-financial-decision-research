@@ -1,0 +1,7 @@
+# Single next decision
+
+Independent readiness PASS; request separate exact-bound launch approval for the unchanged v154 comparison. User approved3600seconds and resource-only readiness, not this execution. See final bindingreview/finalmanifest forclosure.
+
+Exactly3fresh simple42/43/44 fits1048576transitions/64updates each;36new unique policy evaluations plus9exactrepeats; reuse3customcontrols/51passes. Combined96passes; no newstudy, checkpointselection, extra seed orchangedscientificgate. PriorityHigh; ThinkingLevelHigh. TrainingRequiredYes; CodeChangesNo forlaunch, onlyauthorization/sessionreceipts andrequestedmonitoring. ExpectedEvidence: reviewed matchedsimple-versuscustom marketresults underoriginalgates, no profitpromise.
+
+Bind readiness_stop.json, pins.json, readiness_review.json, original154protocol, originalamendment, resource_amendment.md, approval.json, budget_origin.json and readiness_handoff.json. Minimumlaunchcarry180871.253224507; remaining56494.236577332 before allchargedlaunchpreparation. New launch_session muststart beforeverificationwork and preservefull180tail; do not use stopactivealone or refund olddebt. Recheck first-fit54000reserve, currentresources, source/runtime/data guards andWindowsJobassignment; anyfailureblocks. Initial20mincooling due, then5activeh/20min. Approximate10–11hplanning; scheduleETA+10min onlyafterapprovedlaunch. No automaticretry/extension/collector/protectedoutcomes/liveorders.

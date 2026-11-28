@@ -1,0 +1,13 @@
+# Independent recovery implementation readiness
+
+Approved for the explicitly authorized same-study recovery, bound to recovery_pins.json SHA256 `05c4b8bbb3822d7568f848532384c0af4bd56c048dd0a1181178b966792bdeb3`.
+
+Independent review read the original protocol, v117 implementation/readiness, v118 ledger, recovery plan and corrected recovery implementation. Independent execution passed all nine synthetic recovery tests. A separate read-only audit verified all 256 retained pair hashes, ZIP CRCs, seed/arm/contract metadata and endpoints; all four saved prefixes matched original policy tensors, optimizer state, normalization state/settings and reset schedules. Original incident inventory hashes and source/runtime pins verified. No market dataframe was loaded and no market inference or training was performed by this reviewer.
+
+Earlier findings are resolved: final hashing/sealing is followed by budget checks; mutable budget/status files are explicitly excluded from the sealed manifest; internal workers require matching controller/worker identity and token with exclusive job claims; evaluation refuses existing/partial outputs before inference; controller interruption terminates and waits only for its owned worker; common monotonic timestamps account for handoffs and exclude recorded cooling. Exact matrix repeat receipts are checked individually.
+
+The reviewed implementation preserves all four completed cells through an immutable-file hardlink allowlist and original contracts. Remaining seed44 fits start from zero, each in a fresh process, using the unchanged eight-environment market recipe and mandatory scientific prefix gates. Evaluations and diagnostics run in separate bounded processes. Combined active time, cooling debt, unique physical artifact bytes, original gates and 108-stream/126-pass matrix remain enforced.
+
+Evidence: reviewer_tests.log (9 tests passed), reviewer_artifacts.log (256 pairs and four actual scientific prefixes), pinned tests_final.log and inherited_verify.log. Synthetic identity checks cover isolated fitting against uninterrupted training and all four evaluation cost/mode combinations; they do not establish market performance or guarantee the host cannot encounter another memory failure.
+
+Fresh launch process/disk/source checks remain required and are implemented in the launch path. Actual seed44 prefixes, completed market artifacts/economics and independent final-result review remain future execution obligations. Mutable root documentation/dashboard finalization is outside this code-readiness scope. No additional study, protected data access, collector restart or live orders are authorized by this review.

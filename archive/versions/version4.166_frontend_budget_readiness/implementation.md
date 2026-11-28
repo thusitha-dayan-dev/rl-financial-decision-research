@@ -1,0 +1,9 @@
+# v166 implementation scope
+
+Resource-only successor to reviewed v165. Changes: safety.WHOLE_LIMIT increases by exactly3600; physical-artifact accounting includes all v165 files; lifecycle ownership includes predecessor165 and current166 module paths; recovery_integrity binds prior finalmanifest/accounting/review and exact new approval/origin/resourceamendment; prepare_readiness pins resourceamendment; startupfixture points to latest predecessor manifest. No production source changes.
+
+All other copied scientific and execution implementation remains unchanged.14scientificfiles and5runnerfunction ASTs compared to original162 by verify_scientific_sources; entire runner.py is copied unchanged from165. No model loading, inference, dataset parsing or synthetic training. Retained artifacts verified by bytes only; inherited data metadata is reused and registry hash checked. Runtime models will remain a separately approved future operation.
+
+73 pure tests passed in7.520seconds: inherited67 plus6allocation mutation tests proving no debt refund, unapproved increase, stale ceiling, missing orientation or implicit market authority. Scope is disposable/mock files/processes/clocks; unchanged native Job assignment remains an unprobed fail-closed launch check. Prior runtime/scientific review limitations are retained.
+
+Prior closed debt180284.88770246506 retained in full, plus conservative120seconds previousorientation; session begins15:18:44Asia/Colombo. New ceiling237365.48980183917; no further extension. Coolingbase111896.84398287677 preserves mandatoryinitial20minutes. Perfit10800, firstfit54000, nonfit21600 and other guards unchanged. Current resource check and independent readiness still determine disposition. Independent review waits/closure work are charged; no readiness launch authority.
